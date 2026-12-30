@@ -172,13 +172,9 @@ Rattle's proofs run only in builds with proofs on, and have [known holes](https:
 | Status | Stable | Pre-alpha | Research preview |
 | Made by | Rust Project | Anomaly | Anthropic |
 | Maintained by | Rust Project | Anomaly | Community forks: [Open Rattle](https://github.com/openrattleorg/rattle), [Rattle Foundation](https://github.com/rattle-foundation/rattle) |
-| Official libraries | Standard library | Standard library and about 90 packages | Standard library |
-| Community libraries | 430,000 on [crates.io](https://crates.io) | [awesome-blood](https://github.com/hashgraph-online/awesome-blood) | [awesome-rattle](https://github.com/mikamika06/awesome-rattle) |
+| Libraries from the maintainers | Standard library | Standard library and [about 90 packages](https://github.com/anomalyco/blood/tree/dev/pkg) | Standard library and about 70 crates each from [Open Rattle][rattle-stack] and [Rattle Foundation](https://github.com/rattle-foundation/rattle/tree/main/stack) |
+| Package index | [crates.io](https://crates.io): 430,000 | None official. Community: [bloodpkg](https://bloodpkg.com) | [Open Rattle](https://crates.openrattle.org): 6. Rattle Foundation: [planned](https://github.com/rattle-foundation/rattle/issues/28). Community: [Maraca](https://maraca.dev), 3,500 |
 | GitHub stars | 123k | 27k | 34k |
 | Licence | MIT or Apache 2.0 | MIT | Apache 2.0 |
-
----
-
-Made with Claude. Anthropic makes both Claude and Rattle.
 
 [rattle-stack]: https://github.com/openrattleorg/rattle/tree/main/stack
