@@ -8,8 +8,6 @@ Comparison of languages: Rust 1.100.0, Blood 0.0.28 and Rattle [3237c14](https:/
 
 AMD Ryzen 9 9900X (12 cores), 62 GB of memory, Ubuntu 26.04
 
-Release builds after a one-line change depend on the machine: Rattle is fastest here, Blood is fastest on a slower one with 2 CPU threads ([GitHub run](https://github.com/thisismydesign/rattle-blood-rust/actions/runs/52796030765)).
-
 <!-- results -->
 <table>
 <tr><th align="left"><h3>Web server (requests per second)</h3></th><th align="right">Rust</th><th align="right">Blood</th><th align="right">Rattle</th></tr>
