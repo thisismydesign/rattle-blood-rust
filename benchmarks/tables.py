@@ -44,7 +44,7 @@ def line(name, rows, field, show, only=LANGUAGES, **wanted):
 
 def sections():
     web, jobs = load("web"), load("programs")
-    yield "Web server, requests per second", [
+    yield "Web server (requests per second)", [
         line("Get one product", web["rows"], "one", per_second),
         line("List 100 products", web["rows"], "list", per_second),
         line("Place an order", web["rows"], "order", per_second),
@@ -55,7 +55,7 @@ def sections():
         "json": "Update a 19 MB JSON file", "search": "Search 5,000 files for a word", "photo": "Shrink a 24-megapixel photo",
         "start": "Start and exit",
     }
-    yield "Everyday jobs, time", [line(name, jobs["rows"], "seconds", seconds, task=task) for task, name in names.items()]
+    yield "Everyday jobs (time)", [line(name, jobs["rows"], "seconds", seconds, task=task) for task, name in names.items()]
     yield "Memory used", [line("Web server", web["rows"], "memory_mb", megabytes)] + [
         line(names[task], jobs["memory"], "memory_mb", megabytes, task=task) for task in ("logs", "csv", "json", "photo")
     ]
@@ -67,7 +67,7 @@ def sections():
         line(f"{name}, {kind}", web["builds"], "seconds", seconds, mode=mode, kind=kind)
         for mode, name in (("dev", "Dev"), ("release", "Release")) for kind in ("from scratch", "one line changed")
     ]
-    for size, title in (("medium", "15,000 lines, one line changed"), ("large", "145,000 lines, one line changed")):
+    for size, title in (("medium", "15,000-line project (one line changed)"), ("large", "145,000-line project (one line changed)")):
         rows = load(f"builds-{size}")["rows"]
         tasks = {"check": "Check for errors", "dev build": "Dev build", "release build": "Release build", "test": "Build and run tests"}
         lines = [line(name, rows, "seconds", seconds, task=task, kind="leaf") for task, name in tasks.items()]
@@ -78,11 +78,14 @@ def sections():
 
 
 def main():
-    lines = [f"| | | {' | '.join(LANGUAGES)} |", "|---|---|" + "---:|" * len(LANGUAGES)]
+    # HTML, because a Markdown table can't have title rows in a bigger font.
+    lines = ["<table>"]
     for title, rows in sections():
-        for index, cells in enumerate(rows):
-            lines.append(f"| {'' if index else title} | {' | '.join(cells)} |")
-    table = "\n".join(lines)
+        languages = "".join(f'<th align="right">{language}</th>' for language in LANGUAGES)
+        lines.append(f'<tr><th align="left"><h3>{title}</h3></th>{languages}</tr>')
+        for name, *cells in rows:
+            lines.append(f"<tr><td>{name}</td>" + "".join(f'<td align="right">{cell}</td>' for cell in cells) + "</tr>")
+    table = "\n".join([*lines, "</table>"])
     text, found = re.subn(
         r"(<!-- results -->\n).*?(<!-- /results -->)", lambda match: f"{match[1]}{table}\n{match[2]}", README.read_text(), flags=re.S
     )

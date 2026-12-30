@@ -7,44 +7,51 @@ Same programs, same machine. December 2026.
 ## Results
 
 <!-- results -->
-| | | Rust | Blood | Rattle |
-|---|---|---:|---:|---:|
-| Web server, requests per second | Get one product | 170k | 197k | 194k |
-|  | List 100 products | 51k | 90k | 60k |
-|  | Place an order | 154k | 197k | 185k |
-|  | List 20 from Postgres, one user | 24k | 34k | 25k |
-| Everyday jobs, time | Summarize 200 MB of server logs | 167 ms | 78 ms | 83 ms |
-|  | The same on 8 threads | 84 ms | 42 ms | 51 ms |
-|  | Sort a CSV of 500,000 orders | 374 ms | 327 ms | 174 ms |
-|  | Update a 19 MB JSON file | 42 ms | 29 ms | 70 ms |
-|  | Search 5,000 files for a word | 32 ms | 29 ms | 38 ms |
-|  | Shrink a 24-megapixel photo | 151 ms | 155 ms | 132 ms |
-|  | Start and exit | 0.4 ms | 0.36 ms | 0.17 ms |
-| Memory used | Web server | 6.0 MB | 4.3 MB | 1.4 MB |
-|  | Summarize 200 MB of server logs | 59 MB | 56 MB | 31 MB |
-|  | Sort a CSV of 500,000 orders | 150 MB | 98 MB | 136 MB |
-|  | Update a 19 MB JSON file | 68 MB | 61 MB | 111 MB |
-|  | Shrink a 24-megapixel photo | 213 MB | 140 MB | 211 MB |
-| Program size | Web server | 2.8 MB | 2.1 MB | 0.98 MB |
-|  | Everyday jobs | 0.57 MB | 0.61 MB | 0.39 MB |
-| Build the web server | Dev, from scratch | 6.7 s | 2.1 s | 73 ms |
-|  | Dev, one line changed | 201 ms | 281 ms | 74 ms |
-|  | Release, from scratch | 9.4 s | 3.7 s | 329 ms |
-|  | Release, one line changed | 1.2 s | 426 ms | 329 ms |
-| 15,000 lines, one line changed | Check for errors | 83 ms | 37 ms | – |
-|  | Dev build | 132 ms | 183 ms | 20 ms |
-|  | Release build | 558 ms | 339 ms | 116 ms |
-|  | Build and run tests | 131 ms | 28 ms | 258 ms |
-|  | Dev build with proofs | – | – | 5.9 s |
-|  | Compiler memory | 192 MB | 285 MB | 83 MB |
-|  | Compiler memory with proofs | – | – | 1,648 MB |
-| 145,000 lines, one line changed | Check for errors | 795 ms | 60 ms | – |
-|  | Dev build | 1.1 s | 466 ms | 137 ms |
-|  | Release build | 4.3 s | 639 ms | 466 ms |
-|  | Build and run tests | 1.2 s | 55 ms | 2.4 s |
-|  | Dev build with proofs | – | – | 49 s |
-|  | Compiler memory | 763 MB | 749 MB | 294 MB |
-|  | Compiler memory with proofs | – | – | 8,418 MB |
+<table>
+<tr><th align="left"><h3>Web server (requests per second)</h3></th><th align="right">Rust</th><th align="right">Blood</th><th align="right">Rattle</th></tr>
+<tr><td>Get one product</td><td align="right">170k</td><td align="right">197k</td><td align="right">194k</td></tr>
+<tr><td>List 100 products</td><td align="right">51k</td><td align="right">90k</td><td align="right">60k</td></tr>
+<tr><td>Place an order</td><td align="right">154k</td><td align="right">197k</td><td align="right">185k</td></tr>
+<tr><td>List 20 from Postgres, one user</td><td align="right">24k</td><td align="right">34k</td><td align="right">25k</td></tr>
+<tr><th align="left"><h3>Everyday jobs (time)</h3></th><th align="right">Rust</th><th align="right">Blood</th><th align="right">Rattle</th></tr>
+<tr><td>Summarize 200 MB of server logs</td><td align="right">167 ms</td><td align="right">78 ms</td><td align="right">83 ms</td></tr>
+<tr><td>The same on 8 threads</td><td align="right">84 ms</td><td align="right">42 ms</td><td align="right">51 ms</td></tr>
+<tr><td>Sort a CSV of 500,000 orders</td><td align="right">374 ms</td><td align="right">327 ms</td><td align="right">174 ms</td></tr>
+<tr><td>Update a 19 MB JSON file</td><td align="right">42 ms</td><td align="right">29 ms</td><td align="right">70 ms</td></tr>
+<tr><td>Search 5,000 files for a word</td><td align="right">32 ms</td><td align="right">29 ms</td><td align="right">38 ms</td></tr>
+<tr><td>Shrink a 24-megapixel photo</td><td align="right">151 ms</td><td align="right">155 ms</td><td align="right">132 ms</td></tr>
+<tr><td>Start and exit</td><td align="right">0.4 ms</td><td align="right">0.36 ms</td><td align="right">0.17 ms</td></tr>
+<tr><th align="left"><h3>Memory used</h3></th><th align="right">Rust</th><th align="right">Blood</th><th align="right">Rattle</th></tr>
+<tr><td>Web server</td><td align="right">6.0 MB</td><td align="right">4.3 MB</td><td align="right">1.4 MB</td></tr>
+<tr><td>Summarize 200 MB of server logs</td><td align="right">59 MB</td><td align="right">56 MB</td><td align="right">31 MB</td></tr>
+<tr><td>Sort a CSV of 500,000 orders</td><td align="right">150 MB</td><td align="right">98 MB</td><td align="right">136 MB</td></tr>
+<tr><td>Update a 19 MB JSON file</td><td align="right">68 MB</td><td align="right">61 MB</td><td align="right">111 MB</td></tr>
+<tr><td>Shrink a 24-megapixel photo</td><td align="right">213 MB</td><td align="right">140 MB</td><td align="right">211 MB</td></tr>
+<tr><th align="left"><h3>Program size</h3></th><th align="right">Rust</th><th align="right">Blood</th><th align="right">Rattle</th></tr>
+<tr><td>Web server</td><td align="right">2.8 MB</td><td align="right">2.1 MB</td><td align="right">0.98 MB</td></tr>
+<tr><td>Everyday jobs</td><td align="right">0.57 MB</td><td align="right">0.61 MB</td><td align="right">0.39 MB</td></tr>
+<tr><th align="left"><h3>Build the web server</h3></th><th align="right">Rust</th><th align="right">Blood</th><th align="right">Rattle</th></tr>
+<tr><td>Dev, from scratch</td><td align="right">6.7 s</td><td align="right">2.1 s</td><td align="right">73 ms</td></tr>
+<tr><td>Dev, one line changed</td><td align="right">201 ms</td><td align="right">281 ms</td><td align="right">74 ms</td></tr>
+<tr><td>Release, from scratch</td><td align="right">9.4 s</td><td align="right">3.7 s</td><td align="right">329 ms</td></tr>
+<tr><td>Release, one line changed</td><td align="right">1.2 s</td><td align="right">426 ms</td><td align="right">329 ms</td></tr>
+<tr><th align="left"><h3>15,000-line project (one line changed)</h3></th><th align="right">Rust</th><th align="right">Blood</th><th align="right">Rattle</th></tr>
+<tr><td>Check for errors</td><td align="right">83 ms</td><td align="right">37 ms</td><td align="right">–</td></tr>
+<tr><td>Dev build</td><td align="right">132 ms</td><td align="right">183 ms</td><td align="right">20 ms</td></tr>
+<tr><td>Release build</td><td align="right">558 ms</td><td align="right">339 ms</td><td align="right">116 ms</td></tr>
+<tr><td>Build and run tests</td><td align="right">131 ms</td><td align="right">28 ms</td><td align="right">258 ms</td></tr>
+<tr><td>Dev build with proofs</td><td align="right">–</td><td align="right">–</td><td align="right">5.9 s</td></tr>
+<tr><td>Compiler memory</td><td align="right">192 MB</td><td align="right">285 MB</td><td align="right">83 MB</td></tr>
+<tr><td>Compiler memory with proofs</td><td align="right">–</td><td align="right">–</td><td align="right">1,648 MB</td></tr>
+<tr><th align="left"><h3>145,000-line project (one line changed)</h3></th><th align="right">Rust</th><th align="right">Blood</th><th align="right">Rattle</th></tr>
+<tr><td>Check for errors</td><td align="right">795 ms</td><td align="right">60 ms</td><td align="right">–</td></tr>
+<tr><td>Dev build</td><td align="right">1.1 s</td><td align="right">466 ms</td><td align="right">137 ms</td></tr>
+<tr><td>Release build</td><td align="right">4.3 s</td><td align="right">639 ms</td><td align="right">466 ms</td></tr>
+<tr><td>Build and run tests</td><td align="right">1.2 s</td><td align="right">55 ms</td><td align="right">2.4 s</td></tr>
+<tr><td>Dev build with proofs</td><td align="right">–</td><td align="right">–</td><td align="right">49 s</td></tr>
+<tr><td>Compiler memory</td><td align="right">763 MB</td><td align="right">749 MB</td><td align="right">294 MB</td></tr>
+<tr><td>Compiler memory with proofs</td><td align="right">–</td><td align="right">–</td><td align="right">8,418 MB</td></tr>
+</table>
 <!-- /results -->
 
 Release builds, unless it says dev. Rattle is without proofs, unless it says with proofs. [How it's measured](benchmarks/README.md).
