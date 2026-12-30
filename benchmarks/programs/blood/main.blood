@@ -1,0 +1,161 @@
+namespace work
+
+pub struct Numbers { state: u64 }
+
+pub fn Numbers.start() -> Numbers { Numbers { state: 88172645463325252 } }
+
+pub fn Numbers.next(mut n: Numbers) -> u64 {
+    let x = n.state
+    x = x ^ (x << 13)
+    x = x ^ (x >> 7)
+    x = x ^ (x << 17)
+    n.state = x
+    x
+}
+
+priv fn text() -> u64 {
+    let numbers = Numbers.start()
+    let text = ""
+    for _ in 0..6_000_000 {
+        text.push("word")
+        text.push_u64(numbers.next() % 50_000)
+        text.push(" ")
+    }
+    let counts: Map<str, u64> = Map.new()
+    for word in text.split_views(" ") {
+        let _ = counts.update_or_insert_str(word, { => 1 }, { mut count => count += 1 })
+    }
+    let check: u64 = counts.len()
+    for n in 0..50_000 {
+        let word = "word$n"
+        check = check.wrapping_mul(31).wrapping_add(counts.lookup(word) ?? 0)
+    }
+    check
+}
+
+priv fn sort() -> u64 {
+    let numbers = Numbers.start()
+    let items: Vec<u64> = []
+    for _ in 0..10_000_000 { items.push(numbers.next()) }
+    let slice = items.slice_mut(0, items.len())
+    slice.sort_u64()
+    let check: u64 = 0
+    for item in items { check = check.wrapping_mul(31).wrapping_add(item) }
+    check
+}
+
+priv fn map() -> u64 {
+    let numbers = Numbers.start()
+    let map: Map<u64, u64> = Map.new()
+    for n in 0..5_000_000 { map.insert(numbers.next(), n) }
+    let again = Numbers.start()
+    let check: u64 = 0
+    for _ in 0..5_000_000 {
+        let key = again.next()
+        check = check.wrapping_mul(31).wrapping_add(map.lookup(key) ?? 0)
+        if map.contains(key ^ 1) { check = check.wrapping_add(1) }
+    }
+    check
+}
+
+pub struct Node {
+    left: Option<Box<Node>>
+    right: Option<Box<Node>>
+}
+
+priv fn grow(depth: u32) -> Option<Box<Node>> {
+    if depth == 0 { return .None }
+    .Some(Box.new(Node { left: grow(depth - 1), right: grow(depth - 1) }))
+}
+
+priv fn count(tree: Option<Box<Node>>) -> u64 {
+    match tree {
+        .Some(node) => count(node.view().left) + count(node.view().right) + 1
+        .None => 0
+    }
+}
+
+priv fn trees() -> u64 {
+    let total: u64 = 0
+    for _ in 0..10 {
+        let tree = grow(20)
+        total += count(tree)
+    }
+    total
+}
+
+priv fn matrix() -> u64 {
+    let size: u64 = 1024
+    let numbers = Numbers.start()
+    let a: Vec<f64> = []
+    let b: Vec<f64> = []
+    for _ in 0..size * size {
+        a.push((numbers.next() % 100).to_f64())
+        b.push((numbers.next() % 100).to_f64())
+    }
+    let out: Vec<f64> = Vec.filled(size * size, 0.0)
+    for i in 0..size {
+        for k in 0..size {
+            let factor = a[i * size + k]
+            let row = b[k * size..k * size + size]
+            let to = out.slice_mut(i * size, i * size + size)
+            for j in 0..size { to[j] = to[j] + factor * row[j] }
+        }
+    }
+    let check: u64 = 0
+    for value in out { check = check.wrapping_mul(31).wrapping_add(value.to_u64()) }
+    check
+}
+
+priv fn steps(first: u64, last: u64) -> u64 {
+    let total: u64 = 0
+    for start in first..last {
+        let n = start
+        while n != 1 {
+            n = if n % 2 == 0 { n / 2 } else { 3 * n + 1 }
+            total += 1
+        }
+    }
+    total
+}
+
+priv fn threads() -> u64 needs { std.sys.Threads } {
+    let total = std.sync.Shared.new_mutex(0u64)
+    let workers = Vec.new_linear<std.sys.Thread<()>>()
+    for worker in 0..8u64 {
+        let started = std.sys.Thread.spawn((total.share(), worker)) { move job =>
+            let (mine, number) = move job
+            let found = steps(number * 1_000_000 + 1, number * 1_000_000 + 1_000_001)
+            mine.with_mutex { mut n => n += found }
+            std.sync.Shared.release_mutex(move mine)
+        }
+        match move started {
+            .Ok(thread) => workers.push_linear(move thread)
+            .Err(refused) => {
+                let (mine, _) = move refused.arg
+                std.sync.Shared.release_mutex(move mine)
+            }
+        }
+    }
+    workers.drain_with { move thread => std.sys.Thread.join(move thread) }
+    let answer = total.with_mutex { mut n => n }
+    std.sync.Shared.release_mutex(move total)
+    answer
+}
+
+pub fn main() -> u8 needs { std.sys.Env, std.sys.Stdio, std.sys.Threads } fails { std.sys.IoError } {
+    let args = std.os.args()
+    let task = if args.len() > 0 { args[0] } else { "" }
+    let check: u64 = match task {
+        "start" => 0
+        "text" => text()
+        "sort" => sort()
+        "map" => map()
+        "trees" => trees()
+        "matrix" => matrix()
+        "threads" => threads()
+        _ => { return 1 }
+    }
+    std.sys.Stdio.write_out("$check\n")?
+    0
+}

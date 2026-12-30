@@ -1,151 +1,202 @@
-# Rattle, Blood and Rust
+# Rattle vs Blood vs Rust
 
-Which one should you use, and for what?
+Same programs, same machine. December 2026.
 
-Last checked: 30 December 2026. Blood and Rattle both came out this month and change daily, so expect this to date quickly.
-
-## Short answer
-
-- **Rust** for anything you need to ship. It is the only one of the three that is ready for production.
-- **Blood** if you want to try something new and build an app with it. It comes with a lot: web server, database clients, desktop UI, terminal UI.
-- **Rattle** if you need proof that the code is correct. Nothing else here goes as far, but there is little to build apps with.
-
-## Pick by use case
-
-| Use case | Use today | Worth trying | Rust | Blood | Rattle |
-|---|---|---|---|---|---|
-| [Web API](#web-api) | Rust | Blood | Ready | Early | Early |
-| [Web app with a frontend](#web-app-with-a-frontend) | TypeScript, or Rust | Blood or Rattle | Usable | Early | Early |
-| [Desktop app](#desktop-app) | Rust | Blood | Ready | Early | Experiment |
-| [Mobile app](#mobile-app) | Swift, Kotlin or React Native | Blood | Usable | Early | None |
-| [Command-line tool](#command-line-tool) | Rust | Blood | Ready | Usable | Early |
-| [WebAssembly module](#webassembly-module) | Rust | Blood | Ready | Usable | Experiment |
-| [Game](#game) | Rust, or an engine like Godot | Blood | Usable | Experiment | Experiment |
-| [Embedded](#embedded) | Rust | – | Ready | Experiment | None |
-| [Database or network service](#database-or-network-service) | Rust | Rattle | Ready | Early | Experiment |
-| [Code that must be correct](#code-that-must-be-correct) | Rust with Verus or Kani | Rattle | Usable | Early | Early |
-| [Machine learning](#machine-learning) | Python | – | Usable | Experiment | Experiment |
-
-**Ready**: people run it in production. **Usable**: works, with gaps. **Early**: the main pieces exist, but expect bugs and breaking changes. **Experiment**: one or two hobby projects. **None**: nothing we could find.
-
-These ratings are our judgement from reading docs and repos. We have not built an app in each language yet.
-
-### Web API
-
-- **Rust:** [axum](https://github.com/tokio-rs/axum) for HTTP and [sqlx](https://github.com/transact-rs/sqlx) for the database. Mature and well documented.
-- **Blood:** the official [`http`](https://github.com/anomalyco/blood/tree/dev/pkg/http) package has routing, OpenAPI, WebSockets and HTTP/2. There are official [Postgres](https://github.com/anomalyco/blood/tree/dev/pkg/pg), SQLite and Redis clients too. Community frameworks such as [Blust](https://github.com/amragaey/blust) are tiny. TLS is unaudited, so put nginx or Caddy in front.
-- **Rattle:** nothing official. The community fork [Open Rattle](https://github.com/openrattleorg/rattle/tree/main/stack) has a server, Postgres client, sessions and login. Almost none of it is proved yet.
-
-### Web app with a frontend
-
-- **Rust:** [Leptos](https://github.com/leptos-rs/leptos) and [Dioxus](https://github.com/DioxusLabs/dioxus) work well, but have far fewer ready-made components than React.
-- **Blood:** server-rendered HTML through `http`, or [`ui.web`](https://github.com/anomalyco/blood/tree/dev/pkg/ui/web), which runs a Blood UI in the browser through WebAssembly.
-- **Rattle:** Open Rattle has components, signals, routing, server rendering and hot reload. Closest to what a React developer expects, but days old.
-
-### Desktop app
-
-- **Rust:** [Tauri](https://github.com/tauri-apps/tauri) if you want a web UI, [egui](https://github.com/emilk/egui) or [iced](https://github.com/iced-rs/iced) if you don't.
-- **Blood:** the official [`ui`](https://github.com/anomalyco/blood/tree/dev/pkg/ui) package draws native windows on macOS and Linux. Windows is experimental. [Blood Office](https://github.com/saboorsarem/Blood-Office) shows what it can do.
-- **Rattle:** Open Rattle can open a web view on macOS and, partly, Windows. [rpui](https://github.com/avias8/rpui) is an early native toolkit.
-
-### Mobile app
-
-- **Rust:** Tauri and Dioxus both support mobile. Sharing Rust logic under a native UI is the safer route.
-- **Blood:** `ui` has iOS and Android support. [Blood Native](https://github.com/erkamyaman/blood-native) uses React Native's renderer and is in early alpha.
-- **Rattle:** we found no mobile UI toolkit.
-
-### Command-line tool
-
-- **Rust:** [clap](https://github.com/clap-rs/clap) and [ratatui](https://github.com/ratatui/ratatui). Hard to beat.
-- **Blood:** argument parsing is in the standard library and [`tui`](https://github.com/anomalyco/blood/tree/dev/pkg/tui) is official. It already has working [grep](https://github.com/anomalyco/blood/tree/dev/apps/bgrep), find and jq clones. The best place to try Blood.
-- **Rattle:** [clasp](https://github.com/clasp-rt/clasp) parses arguments. The official compiler only targets x86-64 Linux, and its standard library can't start another process.
-
-### WebAssembly module
-
-- **Rust:** the default choice, with good tooling.
-- **Blood:** an official target, tested in CI. In Blood's own benchmark the files are about 25% smaller than Rust's.
-- **Rattle:** unofficial backends only, such as [rattle-wasm](https://github.com/mikamika06/rattle-wasm). Proofs don't cover the WebAssembly output.
-
-### Game
-
-- **Rust:** [Bevy](https://github.com/bevyengine/bevy) is popular and active, but has no finished editor and breaks between versions.
-- **Blood:** [Fletch](https://github.com/jonathanperis/fletch) and [SANG](https://github.com/96Ems/SANG) are both new.
-- **Rattle:** [RattleSnake](https://github.com/SamG-Coder/RattleSnake), on a modified compiler.
-
-### Embedded
-
-- **Rust:** [Embassy](https://github.com/embassy-rs/embassy) and [embedded-hal](https://github.com/rust-embedded/embedded-hal) cover many chips.
-- **Blood:** one community project, for the [ESP32-C6](https://github.com/nskier/blood-esp).
-- **Rattle:** can't target bare metal yet.
-
-### Database or network service
-
-- **Rust:** Tokio and [hyper](https://github.com/hyperium/hyper) are proven at scale.
-- **Blood:** official gRPC, QUIC and key-value packages, all early.
-- **Rattle:** a good fit on paper, because you can prove that a commit is never half-written. [LemmaDB](https://github.com/reachjalil/lemmadb) and [RattleSQL](https://github.com/RattleSQL/RattleSQL) are trying it.
-
-### Code that must be correct
-
-Cryptography, money, parsers, access control.
-
-- **Rust:** [Verus](https://github.com/verus-lang/verus) proves code correct and [Kani](https://github.com/model-checking/kani) checks it within limits. Both are add-ons and cover part of the language.
-- **Blood:** contracts are checked while the program runs. They are not proofs. The [`verify`](https://github.com/anomalyco/blood/tree/dev/pkg/verify) package can check every state of a small model, which suits protocols and workflows.
-- **Rattle:** the reason the language exists. You state what a function must do, and the build fails if the proof doesn't hold. It has known holes and no security audit, so don't rely on it alone.
-
-### Machine learning
-
-- **Rust:** [candle](https://github.com/huggingface/candle) is good for running models.
-- **Blood:** [blood-torch](https://github.com/tribaxat/blood-torch) trains small models.
-- **Rattle:** [ml-with-rattle](https://github.com/ZW471/ml-with-rattle), a proved library with GPU support.
-
-## The languages side by side
-
-| | Rust | Blood | Rattle |
-|---|---|---|---|
-| First public release | 2015 (1.0) | December 2026 | December 2026 |
-| Made by | Rust Project | Anomaly (makers of OpenCode) | Anthropic |
-| Status | Stable | Pre-alpha, about one release a day | Research preview, no longer maintained by Anthropic |
-| Who continues it | – | Anomaly, no outside pull requests | Community forks, mainly [Open Rattle](https://github.com/openrattleorg/rattle) and [Rattle Foundation](https://github.com/rattle-foundation/rattle) |
-| Memory safety | Checked by the compiler | Checked by the compiler, with known gaps | Proved, if you build with proofs on |
-| Garbage collector | No | No | No |
-| Lifetime annotations | Yes | No | Yes |
-| `requires` / `ensures` | Add-on tools | Built in, checked at run time | Built in, proved at build time |
-| Platforms | Nearly everything | macOS, Linux, WebAssembly. Windows experimental | x86-64 Linux. More in the forks |
-| Package manager | Cargo | Built in | None official, several competing |
-| Libraries | Huge | About 90 official packages, plus a fast-growing community | Standard library only, plus many small community projects |
-| Learning curve (our guess) | Steep | Easier than Rust, as there are no lifetimes | Like Rust. Much steeper once you write proofs |
-| Licence | MIT or Apache 2.0 | MIT | Apache 2.0 |
+[Speed](#speed) · [Memory and size](#memory-and-size) · [Build and test](#build-and-test) · [Features](#features) · [Use cases](#use-cases) · [Ecosystem](#ecosystem)
 
 ## Speed
 
-**Running:** about the same. In [small](https://github.com/vromanov/langbench) [tests](https://github.com/bebuu-998/rattle-vs-blood-vs-rust) by others, the differences are mostly noise. Pick on other grounds.
-
-**Rebuilding after a change:** this is where they differ. These numbers are from other people's tests, on different machines, so only compare within a row.
-
-| Test | Rust | Blood | Rattle |
+<!-- speed -->
+|  | Rust | Blood | Rattle |
 |---|---:|---:|---:|
-| [Check 1M lines after a small edit](https://github.com/anomalyco/blood-benchmarks) | 0.54 s | **0.08 s** | – |
-| Build that same project after the edit | **0.74 s** | 9.5 s | – |
-| [Release rebuild of a small program](https://github.com/javierbits/blood-bench) | 2.99 s | **0.16 s** | – |
-| [Dev rebuild of a small program](https://github.com/arjaythedev/rattle-rust-c-benchmarks) | 0.066 s | – | **0.003 s** (no proofs) |
+| Web server, requests/s | 174k | **200k** | **201k** |
+| Web server, slowest 1% | 0.36 ms | 0.39 ms | **0.32 ms** |
+| Count words, 6M words | 209 ms | **134 ms** | 142 ms |
+| Sort 10M integers | **125 ms** | **123 ms** | **125 ms** |
+| Hash map, 5M entries | 826 ms | 322 ms | **239 ms** |
+| Binary trees, 10M nodes | 228 ms | 88 ms | **70 ms** |
+| Matrix multiply, 1024 × 1024 | 91 ms | **83 ms** | **80 ms** |
+| Number crunching, 8 threads | **112 ms** | 189 ms | 176 ms |
+| Start and exit | 0.42 ms | 0.33 ms | **0.16 ms** |
+<!-- /speed -->
 
-Blood tells you about errors very quickly, but can be slow to produce a program you can run. The first two rows come from Blood's own team and an older version. In the third, Rust used its slowest build settings.
+**Bold**: best, or within 5% of it. Release builds. Rattle without proofs. Web server on one CPU core: [axum](https://github.com/tokio-rs/axum), Blood's [`http`](https://github.com/anomalyco/blood/tree/dev/pkg/http), [rattle-http](https://github.com/omnet-systems/rattle-http).
 
-In the last test Rattle rebuilt about 20 times faster than Rust, but with proofs off. A full build of that program with proofs took about 14 s.
+## Memory and size
 
-Nobody has measured all three on the same project. That is what the benchmarks in this repo are for.
+<!-- memory -->
+| Peak memory | Rust | Blood | Rattle |
+|---|---:|---:|---:|
+| Web server | 4.1 MB | 2.6 MB | **0.7 MB** |
+| Count words, 6M words | **62 MB** | 181 MB | **59 MB** |
+| Sort 10M integers | **79 MB** | 187 MB | **77 MB** |
+| Hash map, 5M entries | 206 MB | 180 MB | **147 MB** |
+| Binary trees, 10M nodes | 34 MB | **18 MB** | **18 MB** |
+| Matrix multiply, 1024 × 1024 | 26 MB | 31 MB | **25 MB** |
+| Start and exit | 2.1 MB | 2.1 MB | **0.4 MB** |
+| Program size on disk | 400 KB | 408 KB | **205 KB** |
+<!-- /memory -->
 
-## What we will measure
+## Build and test
 
-One project, same code in each language, at three sizes. Change one line, then time:
+15,000 lines of code:
 
-1. Finding errors (check)
-2. A build you can run (dev)
-3. An optimised build (release)
-4. Running the tests
+<!-- builds -->
+|  | Rust | Blood | Rattle | Rattle with proofs |
+|---|---:|---:|---:|---:|
+| **From scratch** | | | | |
+| Check for errors | **209 ms** | 245 ms | – | – |
+| Dev build | 358 ms | 472 ms | **19 ms** | 5.86 s |
+| Release build | 544 ms | 770 ms | **116 ms** | 5.96 s |
+| Build and run tests | 400 ms | 436 ms | **261 ms** | – |
+| **After changing one line** | | | | |
+| Check for errors | 83 ms | **37 ms** | – | – |
+| Dev build | 132 ms | 183 ms | **20 ms** | 5.91 s |
+| Dev build, compiler kept running | – | – | 6.1 ms | – |
+| Release build | 558 ms | 339 ms | **116 ms** | 5.91 s |
+| Build and run tests | 131 ms | **28 ms** | 258 ms | – |
+| **Compiler memory, from scratch** | | | | |
+| Dev build | 192 MB | 285 MB | **83 MB** | 1,648 MB |
+| Release build | 202 MB | 299 MB | **189 MB** | 1,665 MB |
+<!-- /builds -->
 
-Rattle gets timed with and without proofs.
+After changing one line, by project size:
+
+<!-- scaling -->
+|  | Rust | Blood | Rattle | Rattle with proofs |
+|---|---:|---:|---:|---:|
+| Check, 1.5k lines | 41 ms | **37 ms** | – | – |
+| Check, 15k lines | 83 ms | **37 ms** | – | – |
+| Check, 145k lines | 795 ms | **60 ms** | – | – |
+| Dev build, 1.5k lines | 52 ms | 134 ms | **7.6 ms** | 2.29 s |
+| Dev build, 15k lines | 132 ms | 183 ms | **20 ms** | 5.91 s |
+| Dev build, 145k lines | 1.09 s | 466 ms | **137 ms** | 49 s |
+<!-- /scaling -->
+
+[How it's measured](benchmarks/README.md).
+
+## Features
+
+✅ yes · 🟡 partly or early · ❌ no
+
+### Safety and correctness
+
+| | Rust | Blood | Rattle |
+|---|---|---|---|
+| Memory safety | ✅ compiler | 🟡 compiler, known gaps | ✅ proved |
+| No data races | ✅ compiler | 🟡 compiler, known gaps | ✅ proved |
+| `unsafe` code proved safe | 🟡 add-ons | ❌ | ✅ |
+| `requires` / `ensures` | 🟡 add-ons | 🟡 at run time | ✅ proved at build time |
+| Proof of correctness | 🟡 [Verus](https://github.com/verus-lang/verus), [Kani](https://github.com/model-checking/kani) | ❌ | ✅ |
+| Proof it never panics | 🟡 add-ons | ❌ | ✅ |
+| Proof the compiled program matches | ❌ | ❌ | ✅ |
+| Model checking | 🟡 [Kani](https://github.com/model-checking/kani), [Loom](https://github.com/tokio-rs/loom) | ✅ [`verify`](https://github.com/anomalyco/blood/tree/dev/pkg/verify) | ❌ |
+| Overflow checks in release builds | 🟡 opt-in | ✅ | ✅ |
+| Limits on what packages can access | ❌ | ✅ | ❌ |
+
+Rattle's proofs run only in builds with proofs on, and have [known holes](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md).
+
+### Language
+
+| | Rust | Blood | Rattle |
+|---|---|---|---|
+| No garbage collector | ✅ | ✅ | ✅ |
+| No lifetime annotations | ❌ | ✅ | ❌ |
+| Compiles Rust code | ✅ | ❌ | 🟡 [Rust dialect](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md) |
+| Async or structured concurrency | ✅ | ✅ | ✅ |
+| Macros | ✅ | 🟡 `@derive` only | 🟡 no procedural macros |
+| Calls C | ✅ | ✅ | 🟡 not covered by proofs |
+
+### Tools
+
+| | Rust | Blood | Rattle |
+|---|---|---|---|
+| Package manager | ✅ | ✅ | 🟡 community |
+| Formatter | ✅ | ✅ | ✅ |
+| Editor support | ✅ | ✅ | 🟡 community |
+| Fuzzing | 🟡 add-on | ✅ | ❌ |
+| Linux | ✅ | ✅ | 🟡 x86-64 only |
+| macOS | ✅ | ✅ | 🟡 community |
+| Windows | ✅ | 🟡 | 🟡 |
+| WebAssembly | ✅ | ✅ | 🟡 community |
+
+## Use cases
+
+✅ ready · 🟡 early · ❌ none found
+
+| | Rust | Blood | Rattle |
+|---|:---:|:---:|:---:|
+| [Web app](#web-app) | ✅ | 🟡 | 🟡 |
+| [Desktop app](#desktop-app) | ✅ | 🟡 | 🟡 |
+| [Mobile app](#mobile-app) | 🟡 | 🟡 | ❌ |
+| [Command-line tool](#command-line-tool) | ✅ | 🟡 | 🟡 |
+| [Game](#game) | 🟡 | 🟡 | 🟡 |
+| [Database or network service](#database-or-network-service) | ✅ | 🟡 | 🟡 |
+
+### Web app
+
+| | Rust | Blood | Rattle |
+|---|---|---|---|
+| Server | ✅ [axum](https://github.com/tokio-rs/axum) | 🟡 [`http`](https://github.com/anomalyco/blood/tree/dev/pkg/http), [Vein](https://github.com/psnwd/vein) | 🟡 [rattle-http](https://github.com/omnet-systems/rattle-http), [`server`][rattle-stack] |
+| Full framework | 🟡 [Loco](https://github.com/loco-rs/loco) | 🟡 [Artery](https://github.com/DavideCarvalho/artery) | 🟡 [Open Rattle stack][rattle-stack] |
+| Frontend | ✅ [Leptos](https://github.com/leptos-rs/leptos), [Dioxus](https://github.com/DioxusLabs/dioxus) | 🟡 [`ui.web`](https://github.com/anomalyco/blood/tree/dev/pkg/ui/web) | 🟡 [`ui-web`][rattle-stack], built with rustc |
+| Postgres | ✅ [sqlx](https://github.com/transact-rs/sqlx) | 🟡 [`pg`](https://github.com/anomalyco/blood/tree/dev/pkg/pg) | 🟡 [`postgres`][rattle-stack] |
+| ORM | ✅ [Diesel](https://github.com/diesel-rs/diesel), [SeaORM](https://github.com/SeaQL/sea-orm) | 🟡 [clot](https://github.com/elcoosp/clot) | ❌ |
+| Login | ✅ [axum-login](https://github.com/maxcountryman/axum-login) | 🟡 [`jwt`](https://github.com/anomalyco/blood/tree/dev/pkg/jwt) | 🟡 [`auth`, `openid`][rattle-stack] |
+| WebSockets | ✅ [tungstenite](https://github.com/snapview/tungstenite-rs) | 🟡 [`http`](https://github.com/anomalyco/blood/tree/dev/pkg/http) | 🟡 [`ws`][rattle-stack] |
+| HTTPS | ✅ [rustls](https://github.com/rustls/rustls) | 🟡 [`tls`](https://github.com/anomalyco/blood/tree/dev/pkg/tls), unaudited | 🟡 [`tls`][rattle-stack], unaudited |
+
+### Desktop app
+
+| | Rust | Blood | Rattle |
+|---|---|---|---|
+| Native UI | ✅ [egui](https://github.com/emilk/egui), [iced](https://github.com/iced-rs/iced) | 🟡 [`ui`](https://github.com/anomalyco/blood/tree/dev/pkg/ui) | 🟡 [rpui](https://github.com/avias8/rpui) |
+| Web-based UI | ✅ [Tauri](https://github.com/tauri-apps/tauri) | 🟡 [Oxy](https://github.com/mysbryce/oxy) | 🟡 [`ui-desktop`][rattle-stack] |
+
+### Mobile app
+
+| | Rust | Blood | Rattle |
+|---|---|---|---|
+| iOS and Android | 🟡 [Tauri](https://github.com/tauri-apps/tauri), [Dioxus](https://github.com/DioxusLabs/dioxus) | 🟡 [`ui`](https://github.com/anomalyco/blood/tree/dev/pkg/ui), [Blood Native](https://github.com/erkamyaman/blood-native) | ❌ |
+
+### Command-line tool
+
+| | Rust | Blood | Rattle |
+|---|---|---|---|
+| Arguments | ✅ [clap](https://github.com/clap-rs/clap) | ✅ built in | 🟡 [clasp](https://github.com/clasp-rt/clasp) |
+| Terminal UI | ✅ [ratatui](https://github.com/ratatui/ratatui) | 🟡 [`tui`](https://github.com/anomalyco/blood/tree/dev/pkg/tui), [batatui](https://github.com/orhun/batatui) | 🟡 [`ui-terminal`][rattle-stack] |
+| Start other programs | ✅ built in | ✅ built in | ❌ |
+
+### Game
+
+| | Rust | Blood | Rattle |
+|---|---|---|---|
+| Engine | 🟡 [Bevy](https://github.com/bevyengine/bevy) | 🟡 [Fletch](https://github.com/jonathanperis/fletch), [SANG](https://github.com/96Ems/SANG) | 🟡 [RattleSnake](https://github.com/SamG-Coder/RattleSnake) |
+
+### Database or network service
+
+| | Rust | Blood | Rattle |
+|---|---|---|---|
+| Async runtime | ✅ [Tokio](https://github.com/tokio-rs/tokio) | ✅ built in | 🟡 [`runtime`][rattle-stack] |
+| gRPC | ✅ [tonic](https://github.com/hyperium/tonic) | 🟡 [`grpc`](https://github.com/anomalyco/blood/tree/dev/pkg/grpc) | ❌ |
+| QUIC | ✅ [quinn](https://github.com/quinn-rs/quinn) | 🟡 [`quic`](https://github.com/anomalyco/blood/tree/dev/pkg/quic) | 🟡 [`http3`][rattle-stack] |
+| Storage engine | ✅ [redb](https://github.com/cberner/redb), [fjall](https://github.com/fjall-rs/fjall) | 🟡 [`kv`](https://github.com/anomalyco/blood/tree/dev/pkg/kv) | 🟡 [LemmaDB](https://github.com/reachjalil/lemmadb), [RattleSQL](https://github.com/RattleSQL/RattleSQL) |
+
+## Ecosystem
+
+| | Rust | Blood | Rattle |
+|---|---|---|---|
+| First release | 2015 (1.0) | December 2026 | December 2026 |
+| Status | Stable | Pre-alpha | Research preview |
+| Made by | Rust Project | Anomaly | Anthropic |
+| Maintained by | Rust Project | Anomaly | Community forks: [Open Rattle](https://github.com/openrattleorg/rattle), [Rattle Foundation](https://github.com/rattle-foundation/rattle) |
+| Official libraries | Standard library | Standard library and about 90 packages | Standard library |
+| Community libraries | 430,000 on [crates.io](https://crates.io) | [awesome-blood](https://github.com/hashgraph-online/awesome-blood) | [awesome-rattle](https://github.com/mikamika06/awesome-rattle) |
+| GitHub stars | 123k | 27k | 34k |
+| Licence | MIT or Apache 2.0 | MIT | Apache 2.0 |
 
 ---
 
-Drafted with Claude. Anthropic makes both Claude and Rattle. Spotted a mistake? Open an issue.
+Made with Claude. Anthropic makes both Claude and Rattle.
+
+[rattle-stack]: https://github.com/openrattleorg/rattle/tree/main/stack

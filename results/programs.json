@@ -1,0 +1,3932 @@
+{
+ "machine": "AMD Ryzen 9 9900X 12-Core Processor, 24 threads, Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+ "versions": {
+  "Rust": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+  "Blood": "blood 0.0.28 (#de7e0ab5, store vintage #b6a0044a)",
+  "Rattle": "sha256 f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0"
+ },
+ "memory": [
+  {
+   "language": "Rust",
+   "task": "start",
+   "memory_mb": 2.08203125
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "memory_mb": 2.0390625
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "memory_mb": 0.3828125
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "memory_mb": 62.078125
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "memory_mb": 181.5
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "memory_mb": 59.4375
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "memory_mb": 78.37890625
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "memory_mb": 186.578125
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "memory_mb": 76.6875
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "memory_mb": 206.28515625
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "memory_mb": 180.19921875
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "memory_mb": 146.4375
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "memory_mb": 34.12890625
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "memory_mb": 18.203125
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "memory_mb": 18.203125
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "memory_mb": 25.73046875
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "memory_mb": 31.484375
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "memory_mb": 24.5625
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "memory_mb": 2.03515625
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "memory_mb": 2.0546875
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "memory_mb": 0.3828125
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "memory_mb": 2.09765625
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "memory_mb": 2.1171875
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "memory_mb": 0.3828125
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "memory_mb": 62.078125
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "memory_mb": 181.484375
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "memory_mb": 59.4375
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "memory_mb": 78.55078125
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "memory_mb": 186.546875
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "memory_mb": 76.5
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "memory_mb": 206.2421875
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "memory_mb": 180.390625
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "memory_mb": 146.625
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "memory_mb": 34.17578125
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "memory_mb": 18.3671875
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "memory_mb": 18.203125
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "memory_mb": 26.10546875
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "memory_mb": 31.8671875
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "memory_mb": 24.5625
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "memory_mb": 2.06640625
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "memory_mb": 1.890625
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "memory_mb": 0.3828125
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "memory_mb": 2.08203125
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "memory_mb": 2.0546875
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "memory_mb": 0.3828125
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "memory_mb": 61.66015625
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "memory_mb": 181.28125
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "memory_mb": 59.25
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "memory_mb": 78.5859375
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "memory_mb": 186.578125
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "memory_mb": 76.6875
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "memory_mb": 206.08203125
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "memory_mb": 180.22265625
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "memory_mb": 146.625
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "memory_mb": 34.12890625
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "memory_mb": 18.46484375
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "memory_mb": 18.203125
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "memory_mb": 25.83984375
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "memory_mb": 31.46875
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "memory_mb": 24.5625
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "memory_mb": 2.26953125
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "memory_mb": 1.84375
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "memory_mb": 0.3828125
+  }
+ ],
+ "stripped_bytes": {
+  "Rust": 400344,
+  "Blood": 408240,
+  "Rattle": 204936
+ },
+ "rows": [
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003750845789909363
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00032002199441194534
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.20626912731677294
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00029914267361164093
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.12323252111673355
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.06938736792653799
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004944289103150368
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.000380014069378376
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00013787951320409775
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003011757507920265
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00013503339141607285
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0002842238172888756
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.09618117846548557
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003059348091483116
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00013018399477005005
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00023687537759542465
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00024031288921833038
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.12416626513004303
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000533662736415863
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00018362514674663544
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00029114726930856705
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.07948870956897736
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005272310227155685
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.08606551960110664
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003932388499379158
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.17807931639254093
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00017880555242300034
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00012460444122552872
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011373311281204224
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.14356723241508007
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.23634283058345318
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.2068570125848055
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08422203548252583
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004934575408697128
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00042150169610977173
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003381352871656418
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12659243401139975
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005220109596848488
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.13288880605250597
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09101414866745472
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0007246918976306915
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.23423403687775135
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0004582209512591362
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004032673314213753
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8212134512141347
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00026490818709135056
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003792615607380867
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.3269098987802863
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.2437518620863557
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.12481690756976604
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0006747785955667496
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12401913944631815
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.000632207840681076
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003197304904460907
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.1402667611837387
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.1703160870820284
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08317604847252369
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005477890372276306
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00036008749157190323
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.07060637883841991
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001751398667693138
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.31658678967505693
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00030988268554210663
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00047104619443416595
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.0793623635545373
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004307283088564873
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002897549420595169
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00013990327715873718
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011538714170455933
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002463730052113533
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00013630744069814682
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002484964206814766
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00012680795043706894
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8272722475230694
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0006284713745117188
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.13391131721436977
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006021717563271523
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00037583615630865097
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00029853079468011856
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003098519518971443
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0002910466864705086
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014342926442623138
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011004693806171417
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00029138755053281784
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011854339390993118
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.09739781450480223
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.2248481810092926
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003014160320162773
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09110242407768965
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.1752004250884056
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00043667107820510864
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.12476189527660608
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.08430024050176144
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006684670224785805
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.21537150163203478
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0006885742768645287
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.07966848742216825
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08589115086942911
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000627678819000721
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00047636497765779495
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001745680347084999
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.3274587206542492
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005400553345680237
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00018397532403469086
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00029625650495290756
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.000134994275867939
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011298246681690216
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.07877674233168364
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0007726419717073441
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00015737488865852356
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09254192933440208
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0007692454382777214
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004344768822193146
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003157239407300949
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002719312906265259
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8238508980721235
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.20953138824552298
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00030556414276361465
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.12423644680529833
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006010988727211952
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.19182127807289362
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.1335989711806178
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003073783591389656
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003851344808936119
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.23547150287777185
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003111734986305237
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.2245253836736083
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006309254094958305
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.12389210052788258
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005736779421567917
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00041016098111867905
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.14787625055760145
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12288453709334135
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00034230295568704605
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.08758482336997986
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005118213593959808
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00029635708779096603
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00032222457230091095
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.11827998515218496
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001853490248322487
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003351503983139992
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000268004834651947
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002482859417796135
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.14151103887706995
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0007876604795455933
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.2387535497546196
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006654513999819756
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12691972963511944
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.1423085881397128
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005523776635527611
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.22807861119508743
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.1257392717525363
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.12376479152590036
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00031966064125299454
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004023658111691475
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00037781987339258194
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.20672025624662638
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005764728412032127
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00034514814615249634
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00016473885625600815
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003097923472523689
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003056935966014862
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.000140494666993618
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00025689322501420975
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.18996387720108032
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.06979035586118698
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000715695321559906
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08369058649986982
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004600454121828079
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002780212089419365
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001539904624223709
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00026840437203645706
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.1052900543436408
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0002494286745786667
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.07977961655706167
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005485014989972115
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09200993832200766
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005814917385578156
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.1970904292538762
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00042030028998851776
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.0903566014021635
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0007116477936506271
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.823749328032136
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004707546904683113
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00016677379608154297
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00035329442471265793
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014864932745695114
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011546630412340164
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001047058030962944
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.13250381220132113
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.31586990132927895
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00032145343720912933
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00033811479806900024
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00013706833124160767
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00044566672295331955
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.23746970761567354
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003260727971792221
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004228837788105011
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.000385223887860775
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8301084470003843
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.12698976043611765
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.08830272313207388
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005332222208380699
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000305885449051857
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00027697067707777023
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014687608927488327
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.18295712117105722
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003606872633099556
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001324489712715149
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.173458743840456
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.14229680504649878
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0007935212925076485
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.13377822656184435
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08312093559652567
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006778230890631676
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.1251719556748867
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006060786545276642
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003511402755975723
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.20737914368510246
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09025117382407188
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005408357828855515
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12299161776900291
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006119702011346817
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00037411320954561234
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00016492977738380432
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00012465473264455795
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.09802124556154013
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.31781277246773243
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006194133311510086
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00032662320882081985
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.06993265263736248
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00031286850571632385
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003452477976679802
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014729611575603485
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002647768706083298
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.08091424871236086
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00030825845897197723
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.22983166482299566
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0008154436945915222
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000466405414044857
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08348128292709589
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00025898683816194534
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.08462717570364475
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12216643802821636
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0007944013923406601
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0004202602431178093
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.0703209126368165
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.14206695277243853
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003249216824769974
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.07988621667027473
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005888165906071663
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09052361641079187
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005028741434216499
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.12425742670893669
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006624748930335045
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.20734437834471464
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.13153055403381586
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005764923989772797
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003688028082251549
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00020285136997699738
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00025766436010599136
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002557104453444481
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00012954417616128922
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00034511834383010864
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.1276290137320757
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0006937040016055107
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0004080776125192642
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00029533449560403824
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.17203672043979168
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002903556451201439
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00031911861151456833
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.18917382322251797
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002906257286667824
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014023389667272568
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001165289431810379
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00010672025382518768
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011389423161745071
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.3228332083672285
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.1230110451579094
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00039328914135694504
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00037578772753477097
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.23796050995588303
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.23451034724712372
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003126980736851692
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00015125423669815063
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0004441840574145317
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8207398615777493
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0007457723841071129
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.08424379490315914
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005127443000674248
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001565944403409958
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00030684657394886017
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.07961562927812338
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.21082331612706184
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005676764994859695
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.23565778229385614
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00031892862170934677
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.22605487890541553
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.19056820217519999
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0002533961087465286
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.12653633020818233
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00047354958951473236
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.10815767291933298
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.17305444367229939
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.000386115163564682
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002915486693382263
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8313177395612001
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12346924562007189
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08363470062613487
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.12477643229067326
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005750199779868126
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00042120087891817093
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00016929861158132553
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00013027526438236237
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00027235131710767746
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.31696076318621635
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006279302760958672
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003343280404806137
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000286969356238842
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.14133305475115776
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00029898248612880707
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.13081519957631826
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005435915663838387
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.06972892954945564
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005519567057490349
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00015060324221849442
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00030197668820619583
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00027650874108076096
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002489779144525528
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00029092561453580856
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00012504588812589645
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011305324733257294
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00026998668909072876
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00024535227566957474
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09106363076716661
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004091588780283928
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8123718183487654
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.1417420832440257
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005955789238214493
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0004098201170563698
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002937018871307373
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.32988129183650017
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12394449952989817
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00032024085521698
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00038961227983236313
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.1808710116893053
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.20874538086354733
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005703512579202652
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003562904894351959
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003064163029193878
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002672327682375908
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002672020345926285
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014068372547626495
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002453811466693878
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00012703891843557358
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011387467384338379
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.06980494316667318
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00043939612805843353
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001559630036354065
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08327012602239847
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.12479633837938309
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.12076701782643795
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.000428774394094944
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001597600057721138
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000295284204185009
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.20225161779671907
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00016075186431407928
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.08058889862149954
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.12739573419094086
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006480477750301361
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.09058539289981127
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.000512612983584404
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00015666428953409195
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011856295168399811
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003155730664730072
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09034536220133305
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005087656900286674
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003482736647129059
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.13229133281856775
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.2268511736765504
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005597816780209541
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.2355196038261056
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003286777064204216
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0004948088899254799
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00015226658433675766
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.22500154934823513
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0007336288690567017
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.135477009229362
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.18631638400256634
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001524975523352623
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00034629926085472107
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.08071180805563927
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00015373900532722473
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.2433041613548994
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005774050951004028
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014610495418310165
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011587701737880707
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.07085467595607042
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.11700349487364292
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00026971660554409027
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002605188637971878
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00012584589421749115
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.14525376074016094
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002707177773118019
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001294231042265892
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00029189884662628174
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.12738255970180035
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.3314991928637028
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006583370268344879
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8363457275554538
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0004546036943793297
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08474455773830414
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00038975290954113007
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003405902534723282
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00031118467450141907
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.19476941879838705
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00015965942293405533
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.2138549229130149
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.13449125736951828
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005246354267001152
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00036052707582712173
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09345907159149647
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00020606722682714462
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.12862950284034014
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0009520892053842545
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.08620943035930395
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0007674414664506912
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00032456032931804657
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003170762211084366
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003050323575735092
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000255020335316658
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001415656879544258
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09103260282427073
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005170218646526337
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00033327657729387283
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.0818025590851903
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.16677953116595745
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00051158107817173
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.23051720391958952
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8407412571832538
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003437064588069916
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00045276060700416565
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.14208925515413284
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.2382289543747902
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005859406664967537
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00033210404217243195
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002929205074906349
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00026699062436819077
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.1257829824462533
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006109373643994331
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003352900967001915
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.13816081266850233
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003172159194946289
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.000164068304002285
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001264568418264389
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.07133742328733206
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.000803760252892971
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12515866942703724
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.08960026036947966
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0007908567786216736
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003657471388578415
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.1887644249945879
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00039606355130672455
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014585349708795547
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.3302064025774598
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.12542093265801668
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005723563954234123
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.2070785891264677
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.08118954580277205
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005799699574708939
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00033248402178287506
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00038712751120328903
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.12198512721806765
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00034496840089559555
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001431889832019806
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011175032705068588
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00010634865611791611
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0002799760550260544
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011948402971029282
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00023974012583494186
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00028955377638339996
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.14229112397879362
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.000532069243490696
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00034138094633817673
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.24014056660234928
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000585620291531086
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001865709200501442
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.13617467042058706
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00033470895141363144
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.32152258418500423
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12273117806762457
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.23328355140984058
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005927542224526405
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.07013628538697958
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.16858939360827208
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005289139226078987
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00030709709972143173
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.12462437711656094
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003258632495999336
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.08433065842837095
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003870585933327675
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002838047221302986
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014524254947900772
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.10933905281126499
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00017676129937171936
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00033602118492126465
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00013455282896757126
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0002805683761835098
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0002940734848380089
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002574427053332329
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8263700623065233
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005487510934472084
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00039265770465135574
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00016548112034797668
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.21165190171450377
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0002831118181347847
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.14802058041095734
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00048687495291233063
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001392308622598648
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08304283767938614
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004891585558652878
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00029580574482679367
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001481296494603157
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.07590500544756651
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09056691825389862
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005428604781627655
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.12397047784179449
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005362378433346748
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003161337226629257
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00036132894456386566
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002723522484302521
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0002996223047375679
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00029738806188106537
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00028910301625728607
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00025475863367319107
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014681555330753326
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.07835944835096598
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8242587149143219
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005529196932911873
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00038015376776456833
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00015908945351839066
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00027343444526195526
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.21867617312818766
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0008190888911485672
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.13271451741456985
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.11225288920104504
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006059184670448303
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003410913050174713
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00015885941684246063
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12387551832944155
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.15647480729967356
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0002334490418434143
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00013839919120073318
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08304740861058235
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006199246272444725
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000354996882379055
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.13795882277190685
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006570247933268547
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00018625985831022263
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003144703805446625
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001422567293047905
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011953525245189667
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.22797528747469187
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.1242357362061739
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00043233204632997513
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.14196147490292788
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004403572529554367
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.09038133919239044
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00042308494448661804
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.06891488004475832
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005545318126678467
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.3192378217354417
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.17392383608967066
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09228603821247816
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.24455773830413818
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003243405371904373
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00017274357378482819
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.12645253259688616
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0004018852487206459
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002738945186138153
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00033127330243587494
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8225691607221961
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005852393805980682
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003646155819296837
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.08008485939353704
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.12591946963220835
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003233170136809349
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00016664434224367142
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.000434105284512043
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.14135844074189663
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.18324505165219307
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0006683859974145889
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0004039593040943146
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003091515973210335
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.23923744913190603
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.23621320631355047
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00025395676493644714
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00052613765001297
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.07078343257308006
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09125668462365866
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.08309679012745619
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.3174148853868246
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005407268181443214
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00031163543462753296
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001613236963748932
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00035804323852062225
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.000304272398352623
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002555195242166519
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00012687873095273972
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08266306482255459
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006129015237092972
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001828223466873169
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00013560429215431213
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00012264028191566467
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003103427588939667
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002733934670686722
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.20817717351019382
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00032235588878393173
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.1259153913706541
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.122650146484375
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.13254757598042488
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.1532999211922288
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005154283717274666
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00030238833278417587
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.07117566931992769
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003718491643667221
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0004616985097527504
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001490805298089981
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00012198928743600845
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8303305953741074
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.000621146522462368
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003973469138145447
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00027630943804979324
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.1403679409995675
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003054942935705185
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.23871194198727608
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12323687877506018
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005733463913202286
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006531570106744766
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002957060933113098
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.2256917953491211
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005809403955936432
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.3234629612416029
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.20686600916087627
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005907416343688965
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000331963412463665
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00028494466096162796
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.15012679807841778
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.1254156632348895
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.09154888242483139
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00042508821934461594
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.000450977124273777
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014955084770917892
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.1372439106926322
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003335876390337944
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.11049322225153446
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00038550514727830887
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00035836361348629
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003123767673969269
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00027650967240333557
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00026085972785949707
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00013767927885055542
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0002979300916194916
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00015606358647346497
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00011410471051931381
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.12419317569583654
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.09491621050983667
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.19045586325228214
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08455976936966181
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0008295187726616859
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.07677223440259695
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005221609026193619
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00032294727861881256
+  },
+  {
+   "language": "Rust",
+   "task": "map",
+   "seconds": 0.8372574802488089
+  },
+  {
+   "language": "Blood",
+   "task": "trees",
+   "seconds": 0.09015124663710594
+  },
+  {
+   "language": "Rattle",
+   "task": "text",
+   "seconds": 0.14127483405172825
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006582969799637794
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00034921709448099136
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0002991417422890663
+  },
+  {
+   "language": "Blood",
+   "task": "sort",
+   "seconds": 0.12324884068220854
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0005557332187891006
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00040644221007823944
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00029881205409765244
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014735758304595947
+  },
+  {
+   "language": "Rust",
+   "task": "trees",
+   "seconds": 0.23715910408645868
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0003186482936143875
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00046939216554164886
+  },
+  {
+   "language": "Rust",
+   "task": "threads",
+   "seconds": 0.12266278080642223
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003954824060201645
+  },
+  {
+   "language": "Rust",
+   "task": "text",
+   "seconds": 0.21146758645772934
+  },
+  {
+   "language": "Rattle",
+   "task": "sort",
+   "seconds": 0.12407117709517479
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00031448155641555786
+  },
+  {
+   "language": "Blood",
+   "task": "matrix",
+   "seconds": 0.08236415404826403
+  },
+  {
+   "language": "Blood",
+   "task": "text",
+   "seconds": 0.1340191811323166
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00032219570130109787
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.0003907233476638794
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00038705766201019287
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00014183763414621353
+  },
+  {
+   "language": "Rattle",
+   "task": "threads",
+   "seconds": 0.17624351661652327
+  },
+  {
+   "language": "Rattle",
+   "task": "matrix",
+   "seconds": 0.0798956947401166
+  },
+  {
+   "language": "Rattle",
+   "task": "map",
+   "seconds": 0.24025245755910873
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006596297025680542
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0003807656466960907
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00032886769622564316
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00015199463814496994
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.000263766385614872
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.00031571462750434875
+  },
+  {
+   "language": "Blood",
+   "task": "threads",
+   "seconds": 0.19949609134346247
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001561446115374565
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00025584083050489426
+  },
+  {
+   "language": "Blood",
+   "task": "start",
+   "seconds": 0.00025375746190547943
+  },
+  {
+   "language": "Rust",
+   "task": "sort",
+   "seconds": 0.1260579414665699
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0005974620580673218
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00018886569887399673
+  },
+  {
+   "language": "Rust",
+   "task": "matrix",
+   "seconds": 0.08989375177770853
+  },
+  {
+   "language": "Rattle",
+   "task": "trees",
+   "seconds": 0.07027999497950077
+  },
+  {
+   "language": "Blood",
+   "task": "map",
+   "seconds": 0.3160534165799618
+  },
+  {
+   "language": "Rust",
+   "task": "start",
+   "seconds": 0.0006476370617747307
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.0001849774271249771
+  },
+  {
+   "language": "Rattle",
+   "task": "start",
+   "seconds": 0.00013299006968736649
+  }
+ ]
+}

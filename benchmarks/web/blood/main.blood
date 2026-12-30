@@ -1,0 +1,19 @@
+namespace web
+
+@derive(std.Json)
+struct Greeting { hello: str }
+
+@derive(http.Api)
+service Greeter {
+    @http.get(path: "/hello/{name}")
+    fn greet(name: str) -> Greeting
+}
+
+layer Greeter.Plain: Greeter {
+    fn greet(name: str) -> Greeting { Greeting { hello: name.clone() } }
+}
+
+pub fn main() needs { std.sys.Env } fails { std.sys.IoError, http.RouteConflict, std.Malformed, std.Overflow } {
+    let port = std.os.args()[0].parse_u64()?.to_u16()
+    provide { std.sys.Host, Greeter.Plain, Greeter.Http.App } { http.serve(port)? }
+}

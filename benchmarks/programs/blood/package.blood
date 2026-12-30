@@ -1,0 +1,4 @@
+Package {
+    name: "work"
+    entry: "work.main"
+}

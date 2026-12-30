@@ -1,0 +1,1894 @@
+{
+ "machine": "AMD Ryzen 9 9900X 12-Core Processor, 24 threads, Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+ "versions": {
+  "Rust": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+  "Blood": "blood 0.0.28 (#de7e0ab5, store vintage #b6a0044a)",
+  "Rattle": "sha256 f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0"
+ },
+ "lines": {
+  "Rust and Rattle": 1462,
+  "Blood": 1396
+ },
+ "rows": [
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 2.3383158314973116,
+   "memory_mb": 1065.8984375
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.05690915882587433,
+   "memory_mb": 100.0703125
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.40960565116256475,
+   "memory_mb": 215.72265625
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.06901858374476433,
+   "memory_mb": 121.01953125
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.08772913180291653,
+   "memory_mb": 153.65234375
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 2.2411874067038298,
+   "memory_mb": 1076.7734375
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.08007355686277151,
+   "memory_mb": 135.10546875
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.05157522577792406,
+   "memory_mb": 23.796875
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.16846400126814842,
+   "memory_mb": 121.37109375
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.337386853992939,
+   "memory_mb": 202.3203125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.007497819140553474,
+   "memory_mb": 40.3359375
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.27923175413161516,
+   "memory_mb": 200.8984375
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.13496209681034088,
+   "memory_mb": 77.421875
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.007398753426969051,
+   "memory_mb": 40.17578125
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 2.2969022300094366,
+   "memory_mb": 1071.55859375
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.288196780718863,
+   "memory_mb": 199.66015625
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.4183160373941064,
+   "memory_mb": 215.7265625
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.08509658463299274,
+   "memory_mb": 141.3203125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 2.2761385329067707,
+   "memory_mb": 1074.23828125
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.13560411427170038,
+   "memory_mb": 77.89453125
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.07001234963536263,
+   "memory_mb": 123.140625
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.05200896039605141,
+   "memory_mb": 23.79296875
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.33389137499034405,
+   "memory_mb": 199.609375
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.08306147065013647,
+   "memory_mb": 136.0859375
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.04678346123546362,
+   "memory_mb": 100.01953125
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.16916126105934381,
+   "memory_mb": 122.33203125
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.07915825583040714,
+   "memory_mb": 135.40625
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.07121447008103132,
+   "memory_mb": 119.66015625
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 2.3051480753347278,
+   "memory_mb": 1062.79296875
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.3284741062670946,
+   "memory_mb": 202.41015625
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.052744822576642036,
+   "memory_mb": 23.953125
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.1343580223619938,
+   "memory_mb": 78.015625
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.2984891412779689,
+   "memory_mb": 199.6953125
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.16888312809169292,
+   "memory_mb": 120.83203125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.007322770543396473,
+   "memory_mb": 41.33984375
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.08906102366745472,
+   "memory_mb": 143.7890625
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 2.313306914642453,
+   "memory_mb": 1052.42578125
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.04812215734273195,
+   "memory_mb": 100.16015625
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.4260835638269782,
+   "memory_mb": 214.16796875
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 0.0017383759841322899,
+   "memory_mb": null
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 0.07326922006905079,
+   "memory_mb": 119.72265625
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 0.04129073861986399,
+   "memory_mb": 47.6484375
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 0.0648665213957429,
+   "memory_mb": 115.2421875
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 2.3108856566250324,
+   "memory_mb": 1054.25
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 0.03324491064995527,
+   "memory_mb": 89.19921875
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 0.14225120469927788,
+   "memory_mb": 136.078125
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 0.05288100894540548,
+   "memory_mb": 111.12890625
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 0.007253791205585003,
+   "memory_mb": 41.2578125
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 0.169300832785666,
+   "memory_mb": 120.75390625
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 0.22202171105891466,
+   "memory_mb": 143.0234375
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 0.02232756558805704,
+   "memory_mb": 59.109375
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 0.05586714018136263,
+   "memory_mb": 23.78515625
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "leaf",
+   "run": 0,
+   "seconds": 2.338911480270326,
+   "memory_mb": 1068.96484375
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 0.1695221895352006,
+   "memory_mb": 120.58203125
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 0.2097808588296175,
+   "memory_mb": 140.73046875
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 2.3141344618052244,
+   "memory_mb": 1067.4921875
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 0.025709851644933224,
+   "memory_mb": 58.73046875
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 0.03385744150727987,
+   "memory_mb": 47.4609375
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 2.293430134654045,
+   "memory_mb": 1059.75390625
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 0.05324988253414631,
+   "memory_mb": 23.796875
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 0.0017039421945810318,
+   "memory_mb": null
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 0.06727634835988283,
+   "memory_mb": 122.3046875
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 0.03288295026868582,
+   "memory_mb": 89.2578125
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 0.058947659097611904,
+   "memory_mb": 110.734375
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 0.13891500514000654,
+   "memory_mb": 135.0703125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 0.007747919298708439,
+   "memory_mb": 40.703125
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 1,
+   "seconds": 0.06116817146539688,
+   "memory_mb": 114.2578125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 0.0018270434811711311,
+   "memory_mb": null
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 0.06979949027299881,
+   "memory_mb": 121.2421875
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 0.04381199646741152,
+   "memory_mb": 46.7109375
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 2.3227449506521225,
+   "memory_mb": 1063.390625
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 0.052025942131876945,
+   "memory_mb": 115.15625
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 0.007326096296310425,
+   "memory_mb": 40.6484375
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 0.027098010294139385,
+   "memory_mb": 58.3515625
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 0.041079613380134106,
+   "memory_mb": 89.33203125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 2.301904850639403,
+   "memory_mb": 1057.21484375
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 0.05393737368285656,
+   "memory_mb": 110.21875
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 0.22419566567987204,
+   "memory_mb": 142.8828125
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 0.05387867335230112,
+   "memory_mb": 23.796875
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 0.12271373067051172,
+   "memory_mb": 136.046875
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 2,
+   "seconds": 0.17162951920181513,
+   "memory_mb": 121.5703125
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 0.03499401733279228,
+   "memory_mb": 46.21484375
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 0.0017506098374724388,
+   "memory_mb": null
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 0.17136977054178715,
+   "memory_mb": 121.34375
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 0.07134085614234209,
+   "memory_mb": 122.8515625
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 2.287812921218574,
+   "memory_mb": 1067.15234375
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 0.053933906368911266,
+   "memory_mb": 24.1796875
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 0.1231147451326251,
+   "memory_mb": 135.30078125
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 0.05248798057436943,
+   "memory_mb": 114.8828125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 2.3039168613031507,
+   "memory_mb": 1060.8203125
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 0.02507765404880047,
+   "memory_mb": 58.1171875
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 0.04157320037484169,
+   "memory_mb": 89.23046875
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 0.007781201973557472,
+   "memory_mb": 40.28125
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 0.22174437064677477,
+   "memory_mb": 141.765625
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "leaf",
+   "run": 3,
+   "seconds": 0.062029268592596054,
+   "memory_mb": 111.2109375
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 0.0017644958570599556,
+   "memory_mb": null
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 2.2632970921695232,
+   "memory_mb": 1063.16015625
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 0.0545061519369483,
+   "memory_mb": 110.86328125
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 2.310412907972932,
+   "memory_mb": 1068.41015625
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 0.07444084156304598,
+   "memory_mb": 120.38671875
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 0.0415202509611845,
+   "memory_mb": 89.26171875
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 0.21686657331883907,
+   "memory_mb": 140.90625
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 0.05396305210888386,
+   "memory_mb": 24.1796875
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 0.05209313798695803,
+   "memory_mb": 114.51171875
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 0.007602234371006489,
+   "memory_mb": 40.33203125
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 0.17406691890209913,
+   "memory_mb": 121.609375
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 0.043374285101890564,
+   "memory_mb": 46.59765625
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 0.13969074375927448,
+   "memory_mb": 134.8203125
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "leaf",
+   "run": 4,
+   "seconds": 0.02352140937000513,
+   "memory_mb": 58.77734375
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 0.0017628436908125877,
+   "memory_mb": null
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 0.06832454819232225,
+   "memory_mb": 124.4765625
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 2.285598959773779,
+   "memory_mb": 1061.140625
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 0.0367477023974061,
+   "memory_mb": 47.640625
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 0.00757359154522419,
+   "memory_mb": 40.6015625
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 0.05676095839589834,
+   "memory_mb": 23.45703125
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 0.17209994327276945,
+   "memory_mb": 121.46875
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 0.031197584234178066,
+   "memory_mb": 89.33203125
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 0.2133148405700922,
+   "memory_mb": 141.02734375
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 0.05142699647694826,
+   "memory_mb": 114.30078125
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 2.3050827523693442,
+   "memory_mb": 1072.55078125
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 0.024770144373178482,
+   "memory_mb": 58.59375
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 0.13051971048116684,
+   "memory_mb": 135.48828125
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "leaf",
+   "run": 5,
+   "seconds": 0.051299696788191795,
+   "memory_mb": 111.58203125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 0.007520182058215141,
+   "memory_mb": 41.00390625
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 0.0029643401503562927,
+   "memory_mb": null
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 0.19053142797201872,
+   "memory_mb": 121.43359375
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 0.19985897559672594,
+   "memory_mb": 141.0625
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 2.28431064914912,
+   "memory_mb": 1058.3984375
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 0.0405590133741498,
+   "memory_mb": 89.1640625
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 0.052445960231125355,
+   "memory_mb": 23.9921875
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 0.03584652952849865,
+   "memory_mb": 47.375
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 0.07180397678166628,
+   "memory_mb": 120.4921875
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 0.05031637009233236,
+   "memory_mb": 115.0
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 2.335098464973271,
+   "memory_mb": 1073.4296875
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 0.05221317335963249,
+   "memory_mb": 111.26171875
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 0.13441519998013973,
+   "memory_mb": 136.37109375
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "leaf",
+   "run": 6,
+   "seconds": 0.023327595554292202,
+   "memory_mb": 59.40234375
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 0.048707425594329834,
+   "memory_mb": 109.4921875
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 0.16828488372266293,
+   "memory_mb": 121.61328125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 0.001978788524866104,
+   "memory_mb": null
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 2.2951115956529975,
+   "memory_mb": 1060.18359375
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 0.022124974988400936,
+   "memory_mb": 57.96484375
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 0.03327831346541643,
+   "memory_mb": 88.33203125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 2.3050551703199744,
+   "memory_mb": 1076.328125
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 0.041915083304047585,
+   "memory_mb": 46.58984375
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 0.06877957284450531,
+   "memory_mb": 120.890625
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 0.051571667194366455,
+   "memory_mb": 110.30859375
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 0.05176425073295832,
+   "memory_mb": 23.79296875
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 0.12213605642318726,
+   "memory_mb": 133.1328125
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 0.22775747906416655,
+   "memory_mb": 143.80078125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 0,
+   "seconds": 0.007976759225130081,
+   "memory_mb": 40.87109375
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 0.07308966293931007,
+   "memory_mb": 119.75
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 0.007236919365823269,
+   "memory_mb": 40.890625
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 0.056854015216231346,
+   "memory_mb": 109.55078125
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 0.030913298949599266,
+   "memory_mb": 89.3125
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 0.05079239420592785,
+   "memory_mb": 23.796875
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 0.22250820510089397,
+   "memory_mb": 144.96875
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 0.059210723266005516,
+   "memory_mb": 111.09375
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 0.16741794534027576,
+   "memory_mb": 121.9375
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 0.03374163433909416,
+   "memory_mb": 45.46484375
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 0.0019031865522265434,
+   "memory_mb": null
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 0.12171768955886364,
+   "memory_mb": 131.8671875
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 2.314351599663496,
+   "memory_mb": 1075.94140625
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 2.307284970767796,
+   "memory_mb": 1065.20703125
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "shared",
+   "run": 1,
+   "seconds": 0.02126065082848072,
+   "memory_mb": 58.07421875
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 0.0020097875967621803,
+   "memory_mb": null
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 0.02198457159101963,
+   "memory_mb": 57.546875
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 0.11321929097175598,
+   "memory_mb": 132.29296875
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 0.05091107729822397,
+   "memory_mb": 23.9609375
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 0.1813727580010891,
+   "memory_mb": 121.5078125
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 0.05035617481917143,
+   "memory_mb": 110.32421875
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 2.2879949221387506,
+   "memory_mb": 1059.546875
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 0.20153354108333588,
+   "memory_mb": 145.171875
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 0.06841982807964087,
+   "memory_mb": 118.9453125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 0.007443707436323166,
+   "memory_mb": 40.734375
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 0.03287484496831894,
+   "memory_mb": 88.48828125
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 2.3382959133014083,
+   "memory_mb": 1067.11328125
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 0.041236598044633865,
+   "memory_mb": 46.265625
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 2,
+   "seconds": 0.04969361890107393,
+   "memory_mb": 108.75
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 0.03924924321472645,
+   "memory_mb": 46.03125
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 0.020710558630526066,
+   "memory_mb": 57.8125
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 0.051156858913600445,
+   "memory_mb": 110.55859375
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 2.3049097768962383,
+   "memory_mb": 1062.4609375
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 2.31379862036556,
+   "memory_mb": 1062.23828125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 0.0018449565395712852,
+   "memory_mb": null
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 0.1826283372938633,
+   "memory_mb": 122.0
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 0.215214510448277,
+   "memory_mb": 144.65625
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 0.06869497522711754,
+   "memory_mb": 120.5625
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 0.05118502117693424,
+   "memory_mb": 24.07421875
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 0.11922756023705006,
+   "memory_mb": 133.80078125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 0.007164742797613144,
+   "memory_mb": 40.84765625
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 0.03234532009810209,
+   "memory_mb": 88.19921875
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 3,
+   "seconds": 0.04710832145065069,
+   "memory_mb": 109.16796875
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 0.03335936553776264,
+   "memory_mb": 46.34375
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 0.006993521936237812,
+   "memory_mb": 40.453125
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 0.052139095030725,
+   "memory_mb": 24.0703125
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 0.03254291042685509,
+   "memory_mb": 88.44140625
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 0.047651621513068676,
+   "memory_mb": 109.4765625
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 0.12177636008709669,
+   "memory_mb": 132.6875
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 2.312910530716181,
+   "memory_mb": 1069.3671875
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 0.17073283437639475,
+   "memory_mb": 121.69921875
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 0.2149909194558859,
+   "memory_mb": 144.1171875
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 2.2735046427696943,
+   "memory_mb": 1061.3203125
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 0.05157811101526022,
+   "memory_mb": 110.48046875
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 0.0018349578604102135,
+   "memory_mb": null
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 0.023782990872859955,
+   "memory_mb": 58.22265625
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "shared",
+   "run": 4,
+   "seconds": 0.06822814792394638,
+   "memory_mb": 121.43359375
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 2.287039427086711,
+   "memory_mb": 1070.78125
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 0.05043213814496994,
+   "memory_mb": 24.1796875
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 0.16975296381860971,
+   "memory_mb": 122.875
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 0.039512136951088905,
+   "memory_mb": 88.17578125
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 0.038635349832475185,
+   "memory_mb": 45.4375
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 2.312369104474783,
+   "memory_mb": 1073.18359375
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 0.007419993169605732,
+   "memory_mb": 40.62109375
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 0.0221334807574749,
+   "memory_mb": 58.0625
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 0.12930632010102272,
+   "memory_mb": 132.1328125
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 0.2138447454199195,
+   "memory_mb": 144.84765625
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 0.07276319898664951,
+   "memory_mb": 121.4765625
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 0.0018572499975562096,
+   "memory_mb": null
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 0.06020174454897642,
+   "memory_mb": 110.14453125
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 5,
+   "seconds": 0.04765228368341923,
+   "memory_mb": 109.52734375
+  },
+  {
+   "language": "Rattle",
+   "task": "release build with proofs",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 2.2988965678960085,
+   "memory_mb": 1062.3984375
+  },
+  {
+   "language": "Rust",
+   "task": "release build",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 0.16890615224838257,
+   "memory_mb": 121.3671875
+  },
+  {
+   "language": "Blood",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 0.12617730908095837,
+   "memory_mb": 133.24609375
+  },
+  {
+   "language": "Rust",
+   "task": "test",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 0.051219817250967026,
+   "memory_mb": 110.625
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 0.0072853900492191315,
+   "memory_mb": 40.96484375
+  },
+  {
+   "language": "Blood",
+   "task": "check",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 0.03395539429038763,
+   "memory_mb": 46.328125
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build with proofs",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 2.3105316311120987,
+   "memory_mb": 1067.25
+  },
+  {
+   "language": "Rattle",
+   "task": "dev build, compiler kept running",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 0.0018295077607035637,
+   "memory_mb": null
+  },
+  {
+   "language": "Blood",
+   "task": "release build",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 0.21922751981765032,
+   "memory_mb": 143.89453125
+  },
+  {
+   "language": "Rattle",
+   "task": "test",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 0.051543476060032845,
+   "memory_mb": 24.1796875
+  },
+  {
+   "language": "Rust",
+   "task": "dev build",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 0.049556901678442955,
+   "memory_mb": 109.4375
+  },
+  {
+   "language": "Rust",
+   "task": "check",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 0.03199915029108524,
+   "memory_mb": 87.73046875
+  },
+  {
+   "language": "Rattle",
+   "task": "release build",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 0.06866067927330732,
+   "memory_mb": 124.95703125
+  },
+  {
+   "language": "Blood",
+   "task": "test",
+   "kind": "shared",
+   "run": 6,
+   "seconds": 0.02186173014342785,
+   "memory_mb": 57.69140625
+  }
+ ]
+}

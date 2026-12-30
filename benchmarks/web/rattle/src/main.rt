@@ -1,0 +1,18 @@
+#![dialect(Rust)]
+
+use rattle_http::json;
+use rattle_http::{App, Config, Request, Response};
+
+fn main() {
+    let mut app = App::new();
+    app.get("/hello/:name", |request: &Request| {
+        let name = request.param("name").unwrap_or("");
+        Response::json(200, &json::object().with("hello", name))
+    });
+    let port = std::env::args().nth(1).unwrap().parse::<u16>().unwrap();
+    let config = Config::default().port(port).loops(1).access_log(false).max_requests_per_connection(1_000_000_000);
+    if let Err(error) = app.serve(config) {
+        eprintln!("cannot serve: {}", error);
+        std::process::exit(1);
+    }
+}

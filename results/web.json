@@ -1,0 +1,130 @@
+{
+ "machine": "AMD Ryzen 9 9900X 12-Core Processor, 24 threads, Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+ "versions": {
+  "Rust": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+  "Blood": "blood 0.0.28 (#de7e0ab5, store vintage #b6a0044a)",
+  "Rattle": "sha256 f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0"
+ },
+ "rows": [
+  {
+   "language": "Blood",
+   "run": 0,
+   "requests_per_second": 200346.07,
+   "median_ms": 0.372,
+   "p99_ms": 0.391,
+   "memory_mb": 2.63671875
+  },
+  {
+   "language": "Rattle",
+   "run": 0,
+   "requests_per_second": 201578.51,
+   "median_ms": 0.296,
+   "p99_ms": 0.313,
+   "memory_mb": 0.65625
+  },
+  {
+   "language": "Rust",
+   "run": 0,
+   "requests_per_second": 175805.83,
+   "median_ms": 0.339,
+   "p99_ms": 0.4,
+   "memory_mb": 4.1484375
+  },
+  {
+   "language": "Rust",
+   "run": 1,
+   "requests_per_second": 174265.9,
+   "median_ms": 0.343,
+   "p99_ms": 0.361,
+   "memory_mb": 4.09375
+  },
+  {
+   "language": "Blood",
+   "run": 1,
+   "requests_per_second": 200885.31,
+   "median_ms": 0.371,
+   "p99_ms": 0.388,
+   "memory_mb": 2.6484375
+  },
+  {
+   "language": "Rattle",
+   "run": 1,
+   "requests_per_second": 200408.16,
+   "median_ms": 0.298,
+   "p99_ms": 0.316,
+   "memory_mb": 0.66015625
+  },
+  {
+   "language": "Rust",
+   "run": 2,
+   "requests_per_second": 173730.6,
+   "median_ms": 0.34400000000000003,
+   "p99_ms": 0.361,
+   "memory_mb": 4.05859375
+  },
+  {
+   "language": "Rattle",
+   "run": 2,
+   "requests_per_second": 200964.99,
+   "median_ms": 0.297,
+   "p99_ms": 0.316,
+   "memory_mb": 0.6640625
+  },
+  {
+   "language": "Blood",
+   "run": 2,
+   "requests_per_second": 200378.85,
+   "median_ms": 0.373,
+   "p99_ms": 0.389,
+   "memory_mb": 2.6328125
+  },
+  {
+   "language": "Rust",
+   "run": 3,
+   "requests_per_second": 173542.32,
+   "median_ms": 0.34400000000000003,
+   "p99_ms": 0.377,
+   "memory_mb": 4.19921875
+  },
+  {
+   "language": "Blood",
+   "run": 3,
+   "requests_per_second": 199761.22,
+   "median_ms": 0.374,
+   "p99_ms": 0.389,
+   "memory_mb": 2.62890625
+  },
+  {
+   "language": "Rattle",
+   "run": 3,
+   "requests_per_second": 199428.12,
+   "median_ms": 0.3,
+   "p99_ms": 0.316,
+   "memory_mb": 0.66015625
+  },
+  {
+   "language": "Rust",
+   "run": 4,
+   "requests_per_second": 174996.48,
+   "median_ms": 0.341,
+   "p99_ms": 0.364,
+   "memory_mb": 4.1875
+  },
+  {
+   "language": "Blood",
+   "run": 4,
+   "requests_per_second": 200200.13,
+   "median_ms": 0.373,
+   "p99_ms": 0.387,
+   "memory_mb": 2.62890625
+  },
+  {
+   "language": "Rattle",
+   "run": 4,
+   "requests_per_second": 200839.44,
+   "median_ms": 0.297,
+   "p99_ms": 0.316,
+   "memory_mb": 0.6640625
+  }
+ ]
+}
