@@ -19,7 +19,9 @@ from pathlib import Path
 
 from common import HERE, LANGUAGES, RUST_ENV, WORK, database, open_rattle, rattle_build, run, save, timed
 
-SERVER_CPU, CLIENT_CPUS = "2", "6-11"
+CPUS = os.cpu_count()
+# On a small computer, wrk gets every core but the server's.
+SERVER_CPU, CLIENT_CPUS = ("2", "6-11") if CPUS >= 12 else ("0", f"1-{CPUS - 1}")
 SOURCES = {"Rust": "rust/src/main.rs", "Blood": "blood/main.blood", "Rattle": "rattle/src/main.rt"}
 REQUESTS = {
     "one": ("/products/7", ["-t6", "-c64"]),

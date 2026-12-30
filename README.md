@@ -1,10 +1,12 @@
 # Rattle vs Blood vs Rust
 
-Same programs, same machine. December 2026.
+Comparison of languages: Rust 1.100.0, Blood 0.0.28 and Rattle [3237c14](https://github.com/anthropics/rattle/commit/3237c1496bb7566637d2bacf51c67d8c984d4e56) (17 December 2026).
 
-[Results](#results) · [Features](#features) · [Use cases](#use-cases) · [Ecosystem](#ecosystem)
+[Performance](#performance) · [Features](#features) · [Use cases](#use-cases) · [Ecosystem](#ecosystem)
 
-## Results
+## Performance
+
+AMD Ryzen 9 9900X (12 cores), 62 GB of memory, Ubuntu 26.04
 
 <!-- results -->
 <table>
@@ -54,7 +56,7 @@ Same programs, same machine. December 2026.
 </table>
 <!-- /results -->
 
-Release builds, unless it says dev. Rattle is without proofs, unless it says with proofs. [How it's measured](benchmarks/README.md).
+Release builds, unless it says dev. Rattle is without proofs, unless it says with proofs. [How it's measured](benchmarks/README.md). The same benchmarks also [run on GitHub](https://github.com/thisismydesign/rattle-blood-rust/actions/workflows/benchmarks.yml).
 
 ## Features
 

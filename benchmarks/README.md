@@ -52,15 +52,10 @@ All results are medians. The raw numbers are in [`results/`](../results), with t
 
 ## Run it
 
-You need Linux, Python 3, `cargo`, `blood`, `clang`, `wrk`, Postgres and GNU `time`, and:
-
-| Variable | Folder |
-|---|---|
-| `RATTLE_HOME` | A prebuilt Rattle with `bin/rattle`, `bin/rattle-run` and `lib/` |
-| `OPEN_RATTLE` | An [Open Rattle](https://github.com/openrattleorg/rattle) checkout, for its libraries and test runner |
-| `RATTLE_HTTP` | A [rattle-http](https://github.com/omnet-systems/rattle-http) checkout |
+You need Linux on x86-64, Python 3, `rustup`, `clang`, `wrk`, Postgres, `zstd` and GNU `time`. `setup.sh` downloads the exact compilers and libraries that the results use.
 
 ```sh
+eval "$(benchmarks/setup.sh ~/rattle-blood-rust-tools)"
 python3 benchmarks/programs.py
 python3 benchmarks/web.py
 python3 benchmarks/builds.py medium --runs 5
@@ -69,3 +64,7 @@ python3 benchmarks/tables.py   # updates README.md
 ```
 
 Run them one at a time on a computer that isn't doing anything else.
+
+## On GitHub
+
+[The workflow](../.github/workflows/benchmarks.yml) runs the same benchmarks on GitHub's computers after each change to them. Its summary compares those numbers with the ones in `results/`. It leaves out proofs at 145,000 lines, which need more memory than those computers have.

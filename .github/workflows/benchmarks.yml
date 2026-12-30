@@ -1,0 +1,60 @@
+name: Benchmarks
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["benchmarks/**", "!benchmarks/README.md", ".github/workflows/benchmarks.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: benchmarks
+  cancel-in-progress: true
+
+jobs:
+  measure:
+    # Each part gets a computer of its own, so that they don't slow each other down.
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: web
+            command: web.py
+          - name: programs
+            command: programs.py
+          - name: builds-medium
+            command: builds.py medium --runs 3 --clean-runs 1 --edits leaf --skip "release build with proofs"
+          # Proofs need more memory at this size than the computer has.
+          - name: builds-large
+            command: builds.py large --runs 3 --clean-runs 1 --edits leaf --skip "release build with proofs" "dev build with proofs"
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq wrk time zstd
+      - run: benchmarks/setup.sh ~/tools > ~/settings
+      - name: Measure
+        run: |
+          . ~/settings
+          export PATH="$PATH:$(ls -d /usr/lib/postgresql/*/bin | tail -1)"
+          rm -r results
+          python3 benchmarks/${{ matrix.command }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.name }}
+          path: results/
+
+  compare:
+    needs: measure
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          path: ci
+          merge-multiple: true
+      - run: python3 benchmarks/compare.py ci >> "$GITHUB_STEP_SUMMARY"
