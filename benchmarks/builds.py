@@ -1,4 +1,4 @@
-"""Times builds and tests: from scratch, and after a one-line change.
+"""Times builds and tests of generated code: from scratch, and after a one-line change.
 
     python3 benchmarks/builds.py medium
     python3 benchmarks/builds.py medium --runs 1     # quick check that everything works
@@ -113,7 +113,7 @@ def rattle(project):
         "dev build with proofs": proofs(proved),
         "release build with proofs": proofs(proved_release, "--release"),
     }
-    if "RATTLE_SOURCE" in os.environ:
+    if "OPEN_RATTLE" in os.environ:
         tests = project / "out/rattle-test"
         tasks["test"] = Command([HERE / "rattle-test.sh", "src/main.rs", tests], folder, outputs=[tests])
     return tasks

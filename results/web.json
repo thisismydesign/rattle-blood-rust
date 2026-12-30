@@ -5,126 +5,400 @@
   "Blood": "blood 0.0.28 (#de7e0ab5, store vintage #b6a0044a)",
   "Rattle": "sha256 f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0"
  },
+ "builds": [
+  {
+   "language": "Blood",
+   "mode": "dev",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 2.139543361030519
+  },
+  {
+   "language": "Rust",
+   "mode": "dev",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 6.7198694590479136
+  },
+  {
+   "language": "Blood",
+   "mode": "release",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 3.6591291166841984
+  },
+  {
+   "language": "Rattle",
+   "mode": "release",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.3199442923069
+  },
+  {
+   "language": "Rattle",
+   "mode": "dev",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 0.0734300296753645
+  },
+  {
+   "language": "Rust",
+   "mode": "release",
+   "kind": "from scratch",
+   "run": 0,
+   "seconds": 9.597365233115852
+  },
+  {
+   "language": "Blood",
+   "mode": "dev",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 2.121478986926377
+  },
+  {
+   "language": "Rattle",
+   "mode": "release",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.34139592200517654
+  },
+  {
+   "language": "Rust",
+   "mode": "dev",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 6.6645634062588215
+  },
+  {
+   "language": "Blood",
+   "mode": "release",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 3.8049973025918007
+  },
+  {
+   "language": "Rust",
+   "mode": "release",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 9.443299054168165
+  },
+  {
+   "language": "Rattle",
+   "mode": "dev",
+   "kind": "from scratch",
+   "run": 1,
+   "seconds": 0.07111505884677172
+  },
+  {
+   "language": "Rust",
+   "mode": "release",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 9.36117033008486
+  },
+  {
+   "language": "Blood",
+   "mode": "dev",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 2.156535550020635
+  },
+  {
+   "language": "Rattle",
+   "mode": "dev",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.07253572903573513
+  },
+  {
+   "language": "Rattle",
+   "mode": "release",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 0.32866326719522476
+  },
+  {
+   "language": "Rust",
+   "mode": "dev",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 6.734753185883164
+  },
+  {
+   "language": "Blood",
+   "mode": "release",
+   "kind": "from scratch",
+   "run": 2,
+   "seconds": 3.6607553930953145
+  },
+  {
+   "language": "Rattle",
+   "mode": "dev",
+   "kind": "one line changed",
+   "run": 0,
+   "seconds": 0.07432021200656891
+  },
+  {
+   "language": "Blood",
+   "mode": "release",
+   "kind": "one line changed",
+   "run": 0,
+   "seconds": 0.43966129794716835
+  },
+  {
+   "language": "Blood",
+   "mode": "dev",
+   "kind": "one line changed",
+   "run": 0,
+   "seconds": 0.38561226706951857
+  },
+  {
+   "language": "Rattle",
+   "mode": "release",
+   "kind": "one line changed",
+   "run": 0,
+   "seconds": 0.3401254350319505
+  },
+  {
+   "language": "Rust",
+   "mode": "release",
+   "kind": "one line changed",
+   "run": 0,
+   "seconds": 1.2107981964945793
+  },
+  {
+   "language": "Rust",
+   "mode": "dev",
+   "kind": "one line changed",
+   "run": 0,
+   "seconds": 0.20118210185319185
+  },
+  {
+   "language": "Rust",
+   "mode": "dev",
+   "kind": "one line changed",
+   "run": 1,
+   "seconds": 0.20216382667422295
+  },
+  {
+   "language": "Rattle",
+   "mode": "release",
+   "kind": "one line changed",
+   "run": 1,
+   "seconds": 0.3211989412084222
+  },
+  {
+   "language": "Blood",
+   "mode": "dev",
+   "kind": "one line changed",
+   "run": 1,
+   "seconds": 0.2812520284205675
+  },
+  {
+   "language": "Blood",
+   "mode": "release",
+   "kind": "one line changed",
+   "run": 1,
+   "seconds": 0.42131317127496004
+  },
+  {
+   "language": "Rattle",
+   "mode": "dev",
+   "kind": "one line changed",
+   "run": 1,
+   "seconds": 0.06992306001484394
+  },
+  {
+   "language": "Rust",
+   "mode": "release",
+   "kind": "one line changed",
+   "run": 1,
+   "seconds": 1.1855894792824984
+  },
+  {
+   "language": "Blood",
+   "mode": "dev",
+   "kind": "one line changed",
+   "run": 2,
+   "seconds": 0.2771151755005121
+  },
+  {
+   "language": "Rattle",
+   "mode": "release",
+   "kind": "one line changed",
+   "run": 2,
+   "seconds": 0.3289420213550329
+  },
+  {
+   "language": "Rattle",
+   "mode": "dev",
+   "kind": "one line changed",
+   "run": 2,
+   "seconds": 0.07353956531733274
+  },
+  {
+   "language": "Blood",
+   "mode": "release",
+   "kind": "one line changed",
+   "run": 2,
+   "seconds": 0.4263920234516263
+  },
+  {
+   "language": "Rust",
+   "mode": "dev",
+   "kind": "one line changed",
+   "run": 2,
+   "seconds": 0.20020330417901278
+  },
+  {
+   "language": "Rust",
+   "mode": "release",
+   "kind": "one line changed",
+   "run": 2,
+   "seconds": 1.1951819825917482
+  }
+ ],
+ "stripped_bytes": {
+  "Rust": 2795488,
+  "Blood": 2105496,
+  "Rattle": 979224
+ },
  "rows": [
   {
-   "language": "Blood",
-   "run": 0,
-   "requests_per_second": 200346.07,
-   "median_ms": 0.372,
-   "p99_ms": 0.391,
-   "memory_mb": 2.63671875
-  },
-  {
    "language": "Rattle",
    "run": 0,
-   "requests_per_second": 201578.51,
-   "median_ms": 0.296,
-   "p99_ms": 0.313,
-   "memory_mb": 0.65625
+   "one": 192850.77,
+   "list": 59504.56,
+   "order": 183410.94,
+   "stored": 23640.58,
+   "memory_mb": 1.3515625
+  },
+  {
+   "language": "Blood",
+   "run": 0,
+   "one": 197335.38,
+   "list": 88063.93,
+   "order": 197225.93,
+   "stored": 34065.66,
+   "memory_mb": 4.34375
   },
   {
    "language": "Rust",
    "run": 0,
-   "requests_per_second": 175805.83,
-   "median_ms": 0.339,
-   "p99_ms": 0.4,
-   "memory_mb": 4.1484375
+   "one": 169893.08,
+   "list": 50884.4,
+   "order": 153472.1,
+   "stored": 23695.52,
+   "memory_mb": 6.0078125
   },
   {
    "language": "Rust",
    "run": 1,
-   "requests_per_second": 174265.9,
-   "median_ms": 0.343,
-   "p99_ms": 0.361,
-   "memory_mb": 4.09375
+   "one": 170412.44,
+   "list": 51001.31,
+   "order": 154503.61,
+   "stored": 23633.96,
+   "memory_mb": 5.91796875
   },
   {
    "language": "Blood",
    "run": 1,
-   "requests_per_second": 200885.31,
-   "median_ms": 0.371,
-   "p99_ms": 0.388,
-   "memory_mb": 2.6484375
+   "one": 197437.89,
+   "list": 87909.81,
+   "order": 197367.97,
+   "stored": 33918.17,
+   "memory_mb": 4.21875
   },
   {
    "language": "Rattle",
    "run": 1,
-   "requests_per_second": 200408.16,
-   "median_ms": 0.298,
-   "p99_ms": 0.316,
-   "memory_mb": 0.66015625
-  },
-  {
-   "language": "Rust",
-   "run": 2,
-   "requests_per_second": 173730.6,
-   "median_ms": 0.34400000000000003,
-   "p99_ms": 0.361,
-   "memory_mb": 4.05859375
-  },
-  {
-   "language": "Rattle",
-   "run": 2,
-   "requests_per_second": 200964.99,
-   "median_ms": 0.297,
-   "p99_ms": 0.316,
-   "memory_mb": 0.6640625
+   "one": 192316.7,
+   "list": 59343.98,
+   "order": 185015.8,
+   "stored": 24800.97,
+   "memory_mb": 1.35546875
   },
   {
    "language": "Blood",
    "run": 2,
-   "requests_per_second": 200378.85,
-   "median_ms": 0.373,
-   "p99_ms": 0.389,
-   "memory_mb": 2.6328125
-  },
-  {
-   "language": "Rust",
-   "run": 3,
-   "requests_per_second": 173542.32,
-   "median_ms": 0.34400000000000003,
-   "p99_ms": 0.377,
+   "one": 196966.17,
+   "list": 90595.81,
+   "order": 198554.17,
+   "stored": 33831.88,
    "memory_mb": 4.19921875
   },
   {
+   "language": "Rust",
+   "run": 2,
+   "one": 169962.65,
+   "list": 50694.61,
+   "order": 154437.99,
+   "stored": 23687.61,
+   "memory_mb": 5.93359375
+  },
+  {
+   "language": "Rattle",
+   "run": 2,
+   "one": 194044.02,
+   "list": 59625.74,
+   "order": 186444.47,
+   "stored": 24747.09,
+   "memory_mb": 1.3515625
+  },
+  {
    "language": "Blood",
    "run": 3,
-   "requests_per_second": 199761.22,
-   "median_ms": 0.374,
-   "p99_ms": 0.389,
-   "memory_mb": 2.62890625
+   "one": 197013.01,
+   "list": 89569.35,
+   "order": 196590.72,
+   "stored": 34005.72,
+   "memory_mb": 4.34375
+  },
+  {
+   "language": "Rust",
+   "run": 3,
+   "one": 170863.2,
+   "list": 51428.96,
+   "order": 154125.42,
+   "stored": 23662.18,
+   "memory_mb": 5.96484375
   },
   {
    "language": "Rattle",
    "run": 3,
-   "requests_per_second": 199428.12,
-   "median_ms": 0.3,
-   "p99_ms": 0.316,
-   "memory_mb": 0.66015625
+   "one": 196185.4,
+   "list": 60122.65,
+   "order": 184065.01,
+   "stored": 24861.24,
+   "memory_mb": 1.35546875
   },
   {
    "language": "Rust",
    "run": 4,
-   "requests_per_second": 174996.48,
-   "median_ms": 0.341,
-   "p99_ms": 0.364,
-   "memory_mb": 4.1875
+   "one": 171115.92,
+   "list": 50713.15,
+   "order": 154626.99,
+   "stored": 23650.24,
+   "memory_mb": 6.046875
   },
   {
    "language": "Blood",
    "run": 4,
-   "requests_per_second": 200200.13,
-   "median_ms": 0.373,
-   "p99_ms": 0.387,
-   "memory_mb": 2.62890625
+   "one": 197253.9,
+   "list": 90324.37,
+   "order": 196662.21,
+   "stored": 34214.83,
+   "memory_mb": 4.30859375
   },
   {
    "language": "Rattle",
    "run": 4,
-   "requests_per_second": 200839.44,
-   "median_ms": 0.297,
-   "p99_ms": 0.316,
-   "memory_mb": 0.6640625
+   "one": 194799.4,
+   "list": 60098.81,
+   "order": 186548.98,
+   "stored": 24890.34,
+   "memory_mb": 1.3515625
   }
  ]
 }

@@ -1,15 +1,118 @@
 #![dialect(Rust)]
 
-use rattle_http::json;
+use std::sync::{Arc, Mutex};
+
+use postgres::{Connection, Options};
+use rattle_http::json::{self, Value};
 use rattle_http::{App, Config, Request, Response};
 
+struct Product {
+    id: i64,
+    name: String,
+    cents: i64,
+    stock: i64,
+    tags: Vec<String>,
+}
+
+impl Product {
+    fn to_json(&self) -> Value {
+        let mut tags = json::array();
+        for tag in self.tags.iter() {
+            tags.push(tag.as_str());
+        }
+        json::object()
+            .with("id", self.id)
+            .with("name", self.name.as_str())
+            .with("cents", self.cents)
+            .with("stock", self.stock)
+            .with("tags", tags)
+    }
+}
+
+fn find(products: &Vec<Product>, id: i64) -> Option<&Product> {
+    products.iter().find(|product| product.id == id)
+}
+
+fn receipt(products: &Vec<Product>, order: &Value) -> Option<Value> {
+    let customer = order.get("customer")?.as_str()?;
+    let items = order.get("items")?.as_array()?;
+    let mut cents: i64 = 0;
+    for item in items.iter() {
+        let product = find(products, item.get("product")?.as_i64()?)?;
+        cents += product.cents * item.get("quantity")?.as_i64()?;
+    }
+    Some(json::object().with("customer", customer).with("items", items.len() as i64).with("cents", cents))
+}
+
+fn stored(database: &mut Connection) -> Result<Value, postgres::Error> {
+    let rows = database.query(
+        "SELECT id, name, cents, stock FROM products WHERE stock > $1::int8 ORDER BY id LIMIT 20",
+        &[&0i64],
+    )?;
+    let mut list = json::array();
+    for row in &rows {
+        list.push(
+            json::object()
+                .with("id", row.get_i64(0)?.unwrap_or(0))
+                .with("name", row.get_text(1)?.unwrap_or(""))
+                .with("cents", row.get_i64(2)?.unwrap_or(0))
+                .with("stock", row.get_i64(3)?.unwrap_or(0)),
+        );
+    }
+    Ok(list)
+}
+
 fn main() {
-    let mut app = App::new();
-    app.get("/hello/:name", |request: &Request| {
-        let name = request.param("name").unwrap_or("");
-        Response::json(200, &json::object().with("hello", name))
-    });
     let port = std::env::args().nth(1).unwrap().parse::<u16>().unwrap();
+    let mut products = Vec::new();
+    for id in 1..101i64 {
+        products.push(Product {
+            id,
+            name: format!("Product {id}"),
+            cents: 100 + id * 37,
+            stock: id * 7 % 50,
+            tags: vec![String::from("home"), String::from("sale")],
+        });
+    }
+    let products = Arc::new(products);
+    let config = postgres::Config::new("127.0.0.1", 55432, "bench").database("bench");
+    let database = Mutex::new(Connection::connect(&config, &Options::default()).ok().unwrap());
+
+    let mut app = App::new();
+    let shop = Arc::clone(&products);
+    app.get("/products", move |_request: &Request| {
+        let mut list = json::array();
+        for product in shop.iter() {
+            list.push(product.to_json());
+        }
+        Response::json(200, &list)
+    });
+    let shop = Arc::clone(&products);
+    app.get("/products/:id", move |request: &Request| {
+        let id = request.param("id").and_then(|id| id.parse::<i64>().ok()).unwrap_or(0);
+        match find(&shop, id) {
+            Some(product) => Response::json(200, &product.to_json()),
+            None => Response::error(404, "no such product"),
+        }
+    });
+    let shop = Arc::clone(&products);
+    app.post("/orders", move |request: &Request| {
+        let order = match request.json() {
+            Ok(order) => order,
+            Err(response) => return response,
+        };
+        match receipt(&shop, &order) {
+            Some(receipt) => Response::json(200, &receipt),
+            None => Response::error(422, "not a valid order"),
+        }
+    });
+    app.get("/stored", move |_request: &Request| {
+        let mut database = database.lock().unwrap();
+        match stored(&mut database) {
+            Ok(list) => Response::json(200, &list),
+            Err(_) => Response::error(500, "the database failed"),
+        }
+    });
     let config = Config::default().port(port).loops(1).access_log(false).max_requests_per_connection(1_000_000_000);
     if let Err(error) = app.serve(config) {
         eprintln!("cannot serve: {}", error);

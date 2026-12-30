@@ -7,4 +7,9 @@ publish = false
 [dependencies]
 axum = "0.8"
 serde = { version = "1", features = ["derive"] }
+sqlx = { version = "0.8", default-features = false, features = ["postgres", "runtime-tokio", "macros"] }
 tokio = { version = "1", features = ["rt", "net", "macros"] }
+
+# Blood and Rattle dev builds have no debug info, so Rust's is off too.
+[profile.dev]
+debug = false

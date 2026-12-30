@@ -1,0 +1,20 @@
+namespace work
+
+@derive(std.Json)
+struct Product {
+    id: u64
+    name: str
+    description: str
+    cents: u64
+    stock: u64
+    tags: Vec<str>
+}
+
+/// Drops products that are out of stock and raises the other prices by 10%.
+fn reprice(input: str, output: str) needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+    let products = std.json.decode<Vec<Product>>(std.sys.Fs.read_text(input)?)?
+    products.retain({ product => product.stock > 0 })
+    for n in 0..products.len() { products[n].cents = products[n].cents * 110 / 100 }
+    std.sys.write_text(output, std.json.encode(products))?
+    std.sys.Stdio.write_out("${products.len()} products\n")?
+}

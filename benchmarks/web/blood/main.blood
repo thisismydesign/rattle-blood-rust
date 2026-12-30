@@ -1,19 +1,114 @@
 namespace web
 
 @derive(std.Json)
-struct Greeting { hello: str }
+struct Product { id: i64, name: str, cents: i64, stock: i64, tags: Vec<str> }
+
+@derive(std.Json)
+struct Stored { id: i64, name: str, cents: i64, stock: i64 }
+
+@derive(std.Json)
+struct Item { product: i64, quantity: i64 }
+
+@derive(std.Json)
+struct Order { customer: str, items: Vec<Item> }
+
+@derive(std.Json)
+struct Receipt { customer: str, items: u64, cents: i64 }
+
+@derive(Copy, Show)
+struct DatabaseFailed {}
+
+impl http.Status for DatabaseFailed {
+    fn status(e: DatabaseFailed) -> u16 { 500 }
+}
 
 @derive(http.Api)
-service Greeter {
-    @http.get(path: "/hello/{name}")
-    fn greet(name: str) -> Greeting
+service Shop {
+    @http.get(path: "/products")
+    fn list() -> Vec<Product>
+
+    @http.get(path: "/products/{id}")
+    fn one(id: i64) -> Product fails { std.NotFound }
+
+    @http.post(path: "/orders")
+    @http.body(order)
+    fn order(order: Order) -> Receipt fails { std.NotFound }
+
+    @http.get(path: "/stored")
+    fn stored() -> Vec<Stored> fails { DatabaseFailed }
 }
 
-layer Greeter.Plain: Greeter {
-    fn greet(name: str) -> Greeting { Greeting { hello: name.clone() } }
+priv fn catalog() -> Vec<Product> {
+    let products: Vec<Product> = []
+    for id in 1..101i64 {
+        products.push(Product {
+            id: id
+            name: "Product $id"
+            cents: 100 + id * 37
+            stock: id * 7 % 50
+            tags: ["home", "sale"]
+        })
+    }
+    products
 }
 
-pub fn main() needs { std.sys.Env } fails { std.sys.IoError, http.RouteConflict, std.Malformed, std.Overflow } {
+priv fn find(products: [Product], id: i64) -> view Product from { products } fails { std.NotFound } {
+    for product in products { if product.id == id { return product } }
+    fail std.NotFound {}
+}
+
+priv fn number(cell: Option<Vec<u8>>) -> i64 {
+    match cell {
+        .Some(bytes) => std.num.parse_i64_bytes(bytes) ?? 0
+        .None => 0
+    }
+}
+
+priv fn text(cell: Option<Vec<u8>>) -> str {
+    match cell {
+        .Some(bytes) => std.text.from_utf8_slice(bytes) ?? ""
+        .None => ""
+    }
+}
+
+priv fn open() -> std.sync.Shared<std.sync.Mutex<pg.Conn>> needs { std.sys.Net, std.sys.Dns, std.sys.Poll, std.sys.Clock, std.sys.Random, std.sys.TlsRoots, crypto.Crypto, tls.Tls } fails { pg.Error } {
+    let conn = pg.connect(pg.Config { host: "127.0.0.1", port: 55432, user: "bench", database: "bench", sslmode: .Disable })?
+    std.sync.Shared.new_mutex(move conn)
+}
+
+priv fn hang_up(move database: std.sync.Shared<std.sync.Mutex<pg.Conn>>) needs { std.sys.Net, std.sys.Poll, tls.Tls } {
+    std.sync.Shared.release_mutex_with(move database, { move conn => pg.Conn.close(move conn) })
+}
+
+layer Shop.Live: Shop needs { std.sys.Net, std.sys.Dns, std.sys.Poll, std.sys.Clock, std.sys.Random, std.sys.TlsRoots, crypto.Crypto, tls.Tls } fails { pg.Error } {
+    let products: Vec<Product> = catalog()
+    let database: std.sync.Shared<std.sync.Mutex<pg.Conn>> = open()?
+    defer hang_up(move database)
+
+    fn list() -> Vec<Product> { products.clone() }
+
+    fn one(id: i64) -> Product fails { std.NotFound } { find(products, id)?.to_owned() }
+
+    fn order(order: Order) -> Receipt fails { std.NotFound } {
+        let cents: i64 = 0
+        for item in order.items { cents += find(products, item.product)?.cents * item.quantity }
+        Receipt { customer: order.customer.clone(), items: order.items.len(), cents: cents }
+    }
+
+    fn stored() -> Vec<Stored> fails { DatabaseFailed } {
+        std.sync.Shared.with_mutex(database, { mut conn =>
+            let sql = "SELECT id, name, cents, stock FROM products WHERE stock > $$1::int8 ORDER BY id LIMIT 20"
+            let found = conn.query(sql, [pg.Param.text("0")], 1, .Auto) catch { _ => fail DatabaseFailed {} }
+            let list: Vec<Stored> = []
+            for row in found.rows {
+                list.push(Stored { id: number(row[0]), name: text(row[1]), cents: number(row[2]), stock: number(row[3]) })
+            }
+            list
+        })
+    }
+}
+
+pub fn main() needs { std.sys.Env } fails { std.sys.IoError, http.RouteConflict, std.Malformed, std.Overflow, pg.Error } {
     let port = std.os.args()[0].parse_u64()?.to_u16()
-    provide { std.sys.Host, Greeter.Plain, Greeter.Http.App } { http.serve(port)? }
+    provide { std.sys.Host, crypto.Unaudited, tls.Unaudited, Shop.Live, Shop.Http.App } { http.serve(port)? }
 }

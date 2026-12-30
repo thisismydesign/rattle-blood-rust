@@ -2,8 +2,13 @@
 name = "work"
 version = "0.1.0"
 edition = "2021"
+publish = false
 
-[lints.rust]
-unexpected_cfgs = { level = "allow" }
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
 
-[workspace]
+# On with Cargo and off with Rattle, which has its own JSON library.
+[features]
+default = ["cargo"]
+cargo = []

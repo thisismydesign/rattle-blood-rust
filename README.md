@@ -2,78 +2,52 @@
 
 Same programs, same machine. December 2026.
 
-[Speed](#speed) · [Memory and size](#memory-and-size) · [Build and test](#build-and-test) · [Features](#features) · [Use cases](#use-cases) · [Ecosystem](#ecosystem)
+[Results](#results) · [Features](#features) · [Use cases](#use-cases) · [Ecosystem](#ecosystem)
 
-## Speed
+## Results
 
-<!-- speed -->
-|  | Rust | Blood | Rattle |
-|---|---:|---:|---:|
-| Web server, requests/s | 174k | **200k** | **201k** |
-| Web server, slowest 1% | 0.36 ms | 0.39 ms | **0.32 ms** |
-| Count words, 6M words | 209 ms | **134 ms** | 142 ms |
-| Sort 10M integers | **125 ms** | **123 ms** | **125 ms** |
-| Hash map, 5M entries | 826 ms | 322 ms | **239 ms** |
-| Binary trees, 10M nodes | 228 ms | 88 ms | **70 ms** |
-| Matrix multiply, 1024 × 1024 | 91 ms | **83 ms** | **80 ms** |
-| Number crunching, 8 threads | **112 ms** | 189 ms | 176 ms |
-| Start and exit | 0.42 ms | 0.33 ms | **0.16 ms** |
-<!-- /speed -->
+<!-- results -->
+| | | Rust | Blood | Rattle |
+|---|---|---:|---:|---:|
+| Web server, requests per second | Get one product | 170k | 197k | 194k |
+|  | List 100 products | 51k | 90k | 60k |
+|  | Place an order | 154k | 197k | 185k |
+|  | List 20 from Postgres, one user | 24k | 34k | 25k |
+| Everyday jobs, time | Summarize 200 MB of server logs | 167 ms | 78 ms | 83 ms |
+|  | The same on 8 threads | 84 ms | 42 ms | 51 ms |
+|  | Sort a CSV of 500,000 orders | 374 ms | 327 ms | 174 ms |
+|  | Update a 19 MB JSON file | 42 ms | 29 ms | 70 ms |
+|  | Search 5,000 files for a word | 32 ms | 29 ms | 38 ms |
+|  | Shrink a 24-megapixel photo | 151 ms | 155 ms | 132 ms |
+|  | Start and exit | 0.4 ms | 0.36 ms | 0.17 ms |
+| Memory used | Web server | 6.0 MB | 4.3 MB | 1.4 MB |
+|  | Summarize 200 MB of server logs | 59 MB | 56 MB | 31 MB |
+|  | Sort a CSV of 500,000 orders | 150 MB | 98 MB | 136 MB |
+|  | Update a 19 MB JSON file | 68 MB | 61 MB | 111 MB |
+|  | Shrink a 24-megapixel photo | 213 MB | 140 MB | 211 MB |
+| Program size | Web server | 2.8 MB | 2.1 MB | 0.98 MB |
+|  | Everyday jobs | 0.57 MB | 0.61 MB | 0.39 MB |
+| Build the web server | Dev, from scratch | 6.7 s | 2.1 s | 73 ms |
+|  | Dev, one line changed | 201 ms | 281 ms | 74 ms |
+|  | Release, from scratch | 9.4 s | 3.7 s | 329 ms |
+|  | Release, one line changed | 1.2 s | 426 ms | 329 ms |
+| 15,000 lines, one line changed | Check for errors | 83 ms | 37 ms | – |
+|  | Dev build | 132 ms | 183 ms | 20 ms |
+|  | Release build | 558 ms | 339 ms | 116 ms |
+|  | Build and run tests | 131 ms | 28 ms | 258 ms |
+|  | Dev build with proofs | – | – | 5.9 s |
+|  | Compiler memory | 192 MB | 285 MB | 83 MB |
+|  | Compiler memory with proofs | – | – | 1,648 MB |
+| 145,000 lines, one line changed | Check for errors | 795 ms | 60 ms | – |
+|  | Dev build | 1.1 s | 466 ms | 137 ms |
+|  | Release build | 4.3 s | 639 ms | 466 ms |
+|  | Build and run tests | 1.2 s | 55 ms | 2.4 s |
+|  | Dev build with proofs | – | – | 49 s |
+|  | Compiler memory | 763 MB | 749 MB | 294 MB |
+|  | Compiler memory with proofs | – | – | 8,418 MB |
+<!-- /results -->
 
-**Bold**: best, or within 5% of it. Release builds. Rattle without proofs. Web server on one CPU core: [axum](https://github.com/tokio-rs/axum), Blood's [`http`](https://github.com/anomalyco/blood/tree/dev/pkg/http), [rattle-http](https://github.com/omnet-systems/rattle-http).
-
-## Memory and size
-
-<!-- memory -->
-| Peak memory | Rust | Blood | Rattle |
-|---|---:|---:|---:|
-| Web server | 4.1 MB | 2.6 MB | **0.7 MB** |
-| Count words, 6M words | **62 MB** | 181 MB | **59 MB** |
-| Sort 10M integers | **79 MB** | 187 MB | **77 MB** |
-| Hash map, 5M entries | 206 MB | 180 MB | **147 MB** |
-| Binary trees, 10M nodes | 34 MB | **18 MB** | **18 MB** |
-| Matrix multiply, 1024 × 1024 | 26 MB | 31 MB | **25 MB** |
-| Start and exit | 2.1 MB | 2.1 MB | **0.4 MB** |
-| Program size on disk | 400 KB | 408 KB | **205 KB** |
-<!-- /memory -->
-
-## Build and test
-
-15,000 lines of code:
-
-<!-- builds -->
-|  | Rust | Blood | Rattle | Rattle with proofs |
-|---|---:|---:|---:|---:|
-| **From scratch** | | | | |
-| Check for errors | **209 ms** | 245 ms | – | – |
-| Dev build | 358 ms | 472 ms | **19 ms** | 5.86 s |
-| Release build | 544 ms | 770 ms | **116 ms** | 5.96 s |
-| Build and run tests | 400 ms | 436 ms | **261 ms** | – |
-| **After changing one line** | | | | |
-| Check for errors | 83 ms | **37 ms** | – | – |
-| Dev build | 132 ms | 183 ms | **20 ms** | 5.91 s |
-| Dev build, compiler kept running | – | – | 6.1 ms | – |
-| Release build | 558 ms | 339 ms | **116 ms** | 5.91 s |
-| Build and run tests | 131 ms | **28 ms** | 258 ms | – |
-| **Compiler memory, from scratch** | | | | |
-| Dev build | 192 MB | 285 MB | **83 MB** | 1,648 MB |
-| Release build | 202 MB | 299 MB | **189 MB** | 1,665 MB |
-<!-- /builds -->
-
-After changing one line, by project size:
-
-<!-- scaling -->
-|  | Rust | Blood | Rattle | Rattle with proofs |
-|---|---:|---:|---:|---:|
-| Check, 1.5k lines | 41 ms | **37 ms** | – | – |
-| Check, 15k lines | 83 ms | **37 ms** | – | – |
-| Check, 145k lines | 795 ms | **60 ms** | – | – |
-| Dev build, 1.5k lines | 52 ms | 134 ms | **7.6 ms** | 2.29 s |
-| Dev build, 15k lines | 132 ms | 183 ms | **20 ms** | 5.91 s |
-| Dev build, 145k lines | 1.09 s | 466 ms | **137 ms** | 49 s |
-<!-- /scaling -->
-
-[How it's measured](benchmarks/README.md).
+Release builds, unless it says dev. Rattle is without proofs, unless it says with proofs. [How it's measured](benchmarks/README.md).
 
 ## Features
 
