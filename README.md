@@ -83,10 +83,9 @@ Rattle's proofs run only in builds with proofs on, and have [known holes](https:
 |---|---|---|---|
 | No garbage collector | ✅ | ✅ | ✅ |
 | No lifetime annotations | ❌ | ✅ | ❌ |
-| Compiles Rust code | ✅ | ❌ | 🟡 [Rust dialect](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md) |
 | Async or structured concurrency | ✅ | ✅ | ✅ |
 | Macros | ✅ | 🟡 `@derive` only | 🟡 no procedural macros |
-| Calls C | ✅ | ✅ | 🟡 not covered by proofs |
+| Can use C libraries | ✅ | ✅ | 🟡 not covered by proofs |
 
 ### Tools
 
